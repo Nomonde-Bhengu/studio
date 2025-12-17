@@ -3,52 +3,52 @@ import type { LinkedInProfileInput } from '@/ai/flows/linkedin-profile-generator
 import type { PresentationInput } from '@/ai/flows/presentation-generator';
 
 export const professionalBio = {
-    name: "Alex Doe",
-    brandingStatement: "Innovative AI/ML Engineer with a passion for developing intelligent solutions that drive business impact.",
-    about: "A recent bootcamp graduate with a strong foundation in machine learning, data science, and software engineering. I am passionate about leveraging AI to solve real-world problems and am actively seeking opportunities to contribute to a forward-thinking team. My background in project-based learning has equipped me with hands-on experience in the complete machine learning lifecycle, from data collection and preprocessing to model deployment and monitoring.",
-    careerObjectives: "To secure a challenging role as an AI/ML Engineer in a dynamic organization where I can apply my skills in deep learning, natural language processing, and computer vision to create cutting-edge products. I aim to grow with the company, take on new challenges, and eventually lead projects that are at the forefront of AI innovation.",
+    name: "Nomonde Bhengu",
+    brandingStatement: "Passionate about leveraging technology to solve complex problems and build innovative solutions.",
+    about: "A driven and curious individual with a background in software development and a keen interest in AI and Machine Learning. I enjoy creating meaningful applications and am always looking to learn and grow in the tech industry. I thrive in collaborative environments and am passionate about turning ideas into reality.",
+    careerObjectives: "To obtain a challenging position as a Software Engineer with a focus on AI/ML, where I can apply my skills in software development, problem-solving, and machine learning to contribute to innovative projects. I am eager to work with a talented team to build impactful products and continue to develop my expertise.",
     contact: {
-        email: "alex.doe@email.com",
+        email: "nomonde.bhengu@email.com",
         linkedin: "https://www.linkedin.com/in/nomonde-bhengu-89bb94212",
-        github: "https://github.com/alexdoe",
+        github: "https://github.com/nomonde-bhengu",
     },
 };
 
 export const skills = [
-    { name: "Python", level: 95 },
-    { name: "TensorFlow & PyTorch", level: 90 },
-    { name: "Scikit-learn", level: 92 },
-    { name: "SQL & NoSQL", level: 85 },
-    { name: "Docker & Kubernetes", level: 75 },
-    { name: "Cloud (AWS, GCP)", level: 80 },
-    { name: "Data Visualization", level: 88 },
-    { name: "Natural Language Processing", level: 85 },
+    { name: "JavaScript/TypeScript", level: 90 },
+    { name: "React & Next.js", level: 92 },
+    { name: "Node.js", level: 85 },
+    { name: "Python", level: 80 },
+    { name: "SQL & PostgreSQL", level: 88 },
+    { name: "C# & .NET", level: 75 },
+    { name: "Google Cloud Platform", level: 70 },
+    { name: "Agile Methodologies", level: 95 },
 ];
 
 export const projects = [
     {
         id: "1",
-        title: "Sentiment Analysis Engine",
-        description: "A web application that analyzes the sentiment of user-provided text in real-time. Built with a custom-trained NLP model and a React frontend.",
-        tags: ["NLP", "React", "Flask", "PyTorch"],
+        title: "AI-Powered Career Craft",
+        description: "A comprehensive platform that leverages AI to assist users in building their professional brand, from resume generation to LinkedIn profile optimization.",
+        tags: ["Next.js", "Genkit AI", "TailwindCSS", "TypeScript"],
         imagePlaceholderId: "project1",
         liveDemoUrl: "#",
         githubUrl: "#",
     },
     {
         id: "2",
-        title: "E-commerce Recommendation System",
-        description: "A collaborative filtering-based recommendation engine for an e-commerce platform, leading to a 15% increase in user engagement.",
-        tags: ["Recommender Systems", "Scikit-learn", "Pandas", "FastAPI"],
+        title: "Full-Stack Web Development",
+        description: "Developed and maintained various web applications using modern technologies, focusing on creating seamless and intuitive user experiences.",
+        tags: ["React", "Node.js", "PostgreSQL", "JavaScript"],
         imagePlaceholderId: "project2",
         liveDemoUrl: "#",
         githubUrl: "#",
     },
     {
         id: "3",
-        title: "Autonomous Drone Navigation",
-        description: "Capstone Project: Developed a computer vision system using CNNs to enable autonomous drone navigation in complex environments.",
-        tags: ["Computer Vision", "CNNs", "TensorFlow", "ROS"],
+        title: "Software Development Lifecycle",
+        description: "Experienced in the full software development lifecycle, including requirements gathering, design, implementation, testing, and deployment, utilizing Agile methodologies.",
+        tags: [".NET", "C#", "Agile", "Scrum"],
         imagePlaceholderId: "project3",
         liveDemoUrl: "#",
         githubUrl: "#",
@@ -65,11 +65,11 @@ export const defaultResumeData: ATSResumeInput = {
     skills: skills.map(s => s.name),
     experience: [
         {
-            title: "AI/ML Bootcamp Graduate",
-            company: "TechForward Academy",
-            startDate: "Jan 2024",
+            title: "Software Engineer",
+            company: "Innovative Tech Inc.",
+            startDate: "Jan 2023",
             endDate: "Present",
-            description: "Completed an intensive 6-month bootcamp focused on practical AI and Machine Learning skills. Developed and deployed multiple projects, including a capstone on autonomous drone navigation.",
+            description: "Developing and maintaining web applications using modern technologies. Collaborating with cross-functional teams to deliver high-quality software solutions.",
         }
     ],
     projects: projects.map(p => ({
@@ -81,7 +81,7 @@ export const defaultResumeData: ATSResumeInput = {
 
 export const defaultLinkedInData: LinkedInProfileInput = {
     name: professionalBio.name,
-    currentRole: "Aspiring AI/ML Engineer",
+    currentRole: "Software Engineer",
     aboutMe: professionalBio.about,
     careerObjectives: professionalBio.careerObjectives,
     skills: skills.map(s => s.name),
@@ -93,8 +93,8 @@ export const defaultLinkedInData: LinkedInProfileInput = {
 };
 
 export const defaultPresentationData: PresentationInput = {
-    personalIntroduction: `My name is ${professionalBio.name}. I am a recent graduate of the TechForward Academy's AI/ML bootcamp, where I honed my skills in building and deploying intelligent systems.`,
-    projectHighlights: `I've worked on several projects, including a real-time sentiment analysis engine and an e-commerce recommendation system that boosted user engagement by 15%.`,
-    capstoneFunctionality: `My capstone project involved developing a computer vision system for autonomous drone navigation. The system uses convolutional neural networks to identify paths and avoid obstacles in real-time.`,
-    futureLearningPlans: "I am committed to lifelong learning and plan to deepen my expertise in reinforcement learning and explore the applications of generative AI in creative fields.",
+    personalIntroduction: `My name is ${professionalBio.name}. I am a software engineer passionate about building innovative solutions and leveraging technology to solve real-world problems.`,
+    projectHighlights: `I have experience in full-stack development, working on projects like an AI-powered career platform using Next.js and Genkit AI.`,
+    capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
+    futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
