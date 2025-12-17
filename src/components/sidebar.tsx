@@ -14,7 +14,7 @@ const Sidebar = () => {
             <div className="flex flex-col items-center text-center">
                 <div className="relative mb-4">
                     <Image
-                        src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=500&h=500&fit=crop&crop=faces"
+                        src="https://storage.googleapis.com/aai-sit-studio-public-proctor/917a0229-b648-4a5c-8975-d1f5d62f49c5.jpeg"
                         alt={professionalBio.name}
                         width={150}
                         height={150}
