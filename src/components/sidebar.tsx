@@ -9,17 +9,21 @@ import { Github, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
 
 const Sidebar = () => {
+    const getInitials = (name: string) => {
+        const names = name.split(' ');
+        if (names.length > 1) {
+            return `${names[0][0]}${names[1][0]}`;
+        }
+        return names[0].substring(0, 2);
+    };
+
     return (
         <aside className="hidden md:block w-[20rem] bg-secondary/30 p-8 border-r fixed h-full">
             <div className="flex flex-col items-center text-center">
                 <div className="relative mb-4">
-                    <Image
-                        src="https://storage.googleapis.com/aai-sit-studio-public-proctor/917a0229-b648-4a5c-8975-d1f5d62f49c5.jpeg"
-                        alt={professionalBio.name}
-                        width={150}
-                        height={150}
-                        className="rounded-full object-cover border-4 border-primary/50"
-                    />
+                    <div className="w-[150px] h-[150px] rounded-full bg-primary/20 border-4 border-primary/50 flex items-center justify-center">
+                        <span className="text-5xl font-bold text-primary">{getInitials(professionalBio.name)}</span>
+                    </div>
                     <Badge className="absolute bottom-2 right-2">{professionalBio.title}</Badge>
                 </div>
                 <h1 className="text-2xl font-bold">{professionalBio.name}</h1>
