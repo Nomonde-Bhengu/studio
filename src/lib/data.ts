@@ -57,7 +57,7 @@ export const projects = [
         description: "A comprehensive platform that leverages AI to assist users in building their professional brand, from resume generation to LinkedIn profile optimization.",
         tags: ["Next.js", "Genkit AI", "TailwindCSS", "TypeScript"],
         imagePlaceholderId: "project1",
-        liveDemoUrl: "#",
+        liveDemoUrl: "https://studio--studio-6314929847-85136.us-central1.hosted.app/",
         githubUrl: "#",
     },
     {
