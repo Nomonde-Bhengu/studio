@@ -4,51 +4,49 @@ import type { PresentationInput } from '@/ai/flows/presentation-generator';
 
 export const professionalBio = {
     name: "Nomonde Bhengu",
-    title: "AI/ML Engineer",
+    title: "Software Engineer",
     brandingStatement: "Passionate about leveraging technology to solve complex problems and build innovative solutions.",
-    about: "A driven and curious individual with a background in software development and a keen interest in AI and Machine Learning. I enjoy creating meaningful applications and am always looking to learn and grow in the tech industry. I thrive in collaborative environments and am passionate about turning ideas into reality.",
-    careerObjectives: "To obtain a challenging position as a Software Engineer with a focus on AI/ML, where I can apply my skills in software development, problem-solving, and machine learning to contribute to innovative projects. I am eager to work with a talented team to build impactful products and continue to develop my expertise.",
+    about: "I am an energetic, hardworking, and ambitious software engineering graduate with a strong commitment to problem-solving and driving positive change. I excel in team-oriented environments and I am equally capable of handling tasks independently.",
+    careerObjectives: "To obtain a challenging position as a Software Engineer where I can apply my skills in software development, problem-solving, and machine learning to contribute to innovative projects. I am eager to work with a talented team to build impactful products and continue to develop my expertise.",
     contact: {
-        email: "nomonde.bhengu@email.com",
-        phone: "+1 212 555 1234",
+        email: "nomondebhenguu@gmail.com",
+        phone: "0738467371",
         birthday: "June 24, 1998",
-        location: "New York, USA",
+        location: "Johannesburg, South Africa",
         linkedin: "https://www.linkedin.com/in/nomonde-bhengu-89bb94212",
         github: "https://github.com/nomonde-bhengu",
     },
 };
 
 export const skills = [
-    { name: "JavaScript/TypeScript", level: 90 },
-    { name: "React & Next.js", level: 92 },
-    { name: "Node.js", level: 85 },
-    { name: "Python", level: 80 },
-    { name: "SQL & PostgreSQL", level: 88 },
-    { name: "C# & .NET", level: 75 },
-    { name: "Google Cloud Platform", level: 70 },
-    { name: "Agile Methodologies", level: 95 },
-    { name: "Genkit AI", level: 85 },
-    { name: "TailwindCSS", level: 90 },
+    { name: "Python", level: 90 },
+    { name: "Java", level: 80 },
+    { name: "SQL", level: 88 },
+    { name: "HTML, CSS & JavaScript", level: 92 },
+    { name: "Gitlab", level: 85 },
+    { name: "Problem-solving", level: 95 },
+    { name: "Communication", level: 95 },
+    { name: "Organization & Time Management", level: 90 },
 ];
 
 export const experience = [
     {
-        role: "AI/ML Engineer",
-        company: "FutureTech Solutions",
-        period: "2022 — Present",
-        description: "Designing and implementing machine learning models for predictive analytics and natural language processing. Leading the development of AI-driven features from concept to deployment."
+        role: "Software Engineering Student",
+        company: "WeThinkCode__",
+        period: "2023 — 2024",
+        description: "Intensive training in full-stack software development, including Python, Java, and web technologies."
     },
     {
-        role: "Software Developer",
-        company: "InnovateX",
-        period: "2020 — 2022",
-        description: "Developed and maintained full-stack web applications, contributing to both front-end and back-end development. Worked in an agile team to deliver high-quality software."
+        role: "Quality Assurance Specialist",
+        company: "FGRO- RED PTY LTD",
+        period: "2021 — 2023",
+        description: "Tracked, documented, and reported on quality levels. Evaluated agent productivity and ensured performance consistency. Analyzed calls to ensure compliance with company guidelines."
     },
-     {
-        role: "Junior Developer",
-        company: "CodeStart",
-        period: "2019 — 2020",
-        description: "Assisted in the development of web applications and gained foundational experience in software engineering principles and practices."
+    {
+        role: "Customer Service, Collections & Sales Agent",
+        company: "CCI",
+        period: "2020 — 2021",
+        description: "Handled inbound calls, promoted products and services, and assisted customers with payment issues to enhance customer experience."
     }
 ];
 
@@ -85,20 +83,18 @@ export const projects = [
 export const defaultResumeData: ATSResumeInput = {
     name: professionalBio.name,
     email: professionalBio.contact.email,
-    phoneNumber: "123-456-7890",
+    phoneNumber: professionalBio.contact.phone,
     linkedinProfile: professionalBio.contact.linkedin,
     githubProfile: professionalBio.contact.github,
     careerObjectives: professionalBio.careerObjectives,
     skills: skills.map(s => s.name),
-    experience: [
-        {
-            title: "Software Engineer",
-            company: "Innovative Tech Inc.",
-            startDate: "Jan 2023",
-            endDate: "Present",
-            description: "Developing and maintaining web applications using modern technologies. Collaborating with cross-functional teams to deliver high-quality software solutions.",
-        }
-    ],
+    experience: experience.map(e => ({
+        title: e.role,
+        company: e.company,
+        startDate: e.period.split(' — ')[0],
+        endDate: e.period.split(' — ')[1],
+        description: e.description,
+    })),
     projects: projects.map(p => ({
         name: p.title,
         description: p.description,
@@ -108,7 +104,7 @@ export const defaultResumeData: ATSResumeInput = {
 
 export const defaultLinkedInData: LinkedInProfileInput = {
     name: professionalBio.name,
-    currentRole: "Software Engineer",
+    currentRole: professionalBio.title,
     aboutMe: professionalBio.about,
     careerObjectives: professionalBio.careerObjectives,
     skills: skills.map(s => s.name),

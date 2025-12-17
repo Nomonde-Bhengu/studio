@@ -1,26 +1,55 @@
 'use client';
 import Image from 'next/image';
-import { professionalBio, skills, projects, experience } from '@/lib/data';
+import { professionalBio, skills, experience } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Book, Briefcase, Eye, Github, Linkedin, Mail, Send, SquareArrowOutUpRight } from 'lucide-react';
+import { Book, Briefcase, Eye, Github, Linkedin, Mail, Send, SquareArrowOutUpRight, FileText, BotMessageSquare, BarChart3 } from 'lucide-react';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
 import { useState } from 'react';
 import Header from '@/components/header';
+import { projects } from '@/lib/data';
 
 export default function Home() {
   const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
   const [activeSection, setActiveSection] = useState('about');
   
   const navLinks = [
-    { name: 'About', section: 'about' },
-    { name: 'Resume', section: 'resume' },
-    { name: 'Portfolio', section: 'portfolio' },
-    { name: 'Contact', section: 'contact' },
+    { name: 'About', section: 'about', href: '#about' },
+    { name: 'Resume', section: 'resume', href: '#resume' },
+    { name: 'Portfolio', section: 'portfolio', href: '#portfolio' },
+    { name: 'Contact', section: 'contact', href: '#contact' },
+    { name: 'AI Tools', section: 'ai-tools', href: '#ai-tools' },
   ]
+
+  const aiTools = [
+    {
+      title: 'ATS Resume Builder',
+      description: 'Generate an ATS-friendly resume to get past automated screening.',
+      href: '/resume-builder',
+      icon: <FileText size={24} className="text-primary"/>
+    },
+    {
+      title: 'LinkedIn Profile Generator',
+      description: 'Craft a compelling LinkedIn profile that stands out to recruiters.',
+      href: '/linkedin-profile',
+      icon: <Linkedin size={24} className="text-primary"/>
+    },
+    {
+      title: 'Presentation AI',
+      description: 'Create engaging presentations with AI-generated scripts and narration.',
+      href: '/presentation-generator',
+      icon: <BotMessageSquare size={24} className="text-primary"/>
+    },
+    {
+      title: 'Job Strategy Dashboard',
+      description: 'Track your application progress and analyze your job search strategy.',
+      href: '/job-strategy',
+      icon: <BarChart3 size={24} className="text-primary"/>
+    }
+  ];
 
   return (
     <>
@@ -132,6 +161,28 @@ export default function Home() {
             </div>
           </section>
           
+           <section id="ai-tools" className="py-8 mb-16">
+            <h2 className="text-3xl font-bold mb-12 text-primary relative inline-block">
+              AI Career Tools
+              <span className="absolute bottom-[-5px] left-0 w-1/2 h-1 bg-primary"></span>
+            </h2>
+            <div className="grid md:grid-cols-2 gap-8">
+              {aiTools.map((tool) => (
+                <Link key={tool.title} href={tool.href}>
+                  <Card className="bg-secondary/50 hover:bg-secondary/70 transition-colors h-full">
+                    <CardHeader className="flex flex-row items-center gap-4">
+                      {tool.icon}
+                      <CardTitle className='text-xl'>{tool.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <CardDescription>{tool.description}</CardDescription>
+                    </CardContent>
+                  </Card>
+                </Link>
+              ))}
+            </div>
+          </section>
+
           <section id="contact" className="py-8 mb-16">
             <h2 className="text-3xl font-bold mb-12 text-primary relative inline-block">
               Contact
