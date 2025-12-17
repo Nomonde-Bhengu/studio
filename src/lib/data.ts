@@ -11,8 +11,7 @@ export const professionalBio = {
     contact: {
         email: "nomondebhenguu@gmail.com",
         phone: "0738467371",
-        birthday: "June 24, 1998",
-        location: "Johannesburg, South Africa",
+        location: "Durban, South Africa",
         linkedin: "https://www.linkedin.com/in/nomonde-bhengu-89bb94212",
         github: "https://github.com/nomonde-bhengu",
     },
@@ -24,6 +23,7 @@ export const skills = [
     { name: "SQL", level: 88 },
     { name: "HTML, CSS & JavaScript", level: 92 },
     { name: "Gitlab", level: 85 },
+    { name: "AI Prompt Engineering", level: 80 },
     { name: "Problem-solving", level: 95 },
     { name: "Communication", level: 95 },
     { name: "Organization & Time Management", level: 90 },

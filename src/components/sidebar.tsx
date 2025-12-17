@@ -5,7 +5,7 @@ import { professionalBio } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { Github, Linkedin, Mail, Phone, MapPin, Calendar } from 'lucide-react';
+import { Github, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
 
 const Sidebar = () => {
@@ -41,13 +41,6 @@ const Sidebar = () => {
                     <div>
                       <p className="text-muted-foreground text-xs">Phone</p>
                       <a href={`tel:${professionalBio.contact.phone}`} className="hover:text-primary transition-colors">{professionalBio.contact.phone}</a>
-                    </div>
-                  </div>
-                   <div className="flex items-start gap-4">
-                    <div className="bg-secondary p-3 rounded-lg text-primary"><Calendar size={16}/></div>
-                    <div>
-                      <p className="text-muted-foreground text-xs">Birthday</p>
-                      <p>{professionalBio.contact.birthday}</p>
                     </div>
                   </div>
                    <div className="flex items-start gap-4">
