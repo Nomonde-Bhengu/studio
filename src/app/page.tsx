@@ -30,7 +30,7 @@ export default function Home() {
                 </Link>
               </Button>
                <Button asChild variant="outline">
-                <a href="/resume.txt" download>
+                <a href="/resume.txt" download="Nomonde-Bhengu-Resume.txt">
                   My Resume <FileText className="ml-2"/>
                 </a>
               </Button>

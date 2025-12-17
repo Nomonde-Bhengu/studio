@@ -1,66 +1,59 @@
 Nomonde Bhengu
 Software Engineer
-Email: nomondebhenguu@gmail.com
-Phone: 0738467371
-Location: Durban, South Africa
+Email: nomondebhenguu@gmail.com | Phone: 0738467371 | Location: Durban, South Africa
 LinkedIn: https://www.linkedin.com/in/nomonde-bhengu-89bb94212/
 GitHub: https://github.com/nomonde-bhengu
 
-ABOUT
-I am an energetic, hardworking, and ambitious software engineering graduate with a strong commitment to problem-solving and driving positive change. I excel in team-oriented environments and I am equally capable of handling tasks independently.
+==================================================
+CAREER OBJECTIVE
+==================================================
 
-CAREER OBJECTIVES
 To obtain a challenging position as a Software Engineer where I can apply my skills in software development, problem-solving, and machine learning to contribute to innovative projects. I am eager to work with a talented team to build impactful products and continue to develop my expertise.
 
-SKILLS
-- Python
-- Java
-- SQL
-- HTML, CSS & JavaScript
-- Gitlab
-- AI Prompt Engineering
-- Problem-solving
-- Communication
-- Organization & Time Management
+==================================================
+ABOUT ME
+==================================================
 
+I am an energetic, hardworking, and ambitious software engineering graduate with a strong commitment to problem-solving and driving positive change. I excel in team-oriented environments and I am equally capable of handling tasks independently.
+
+==================================================
+SKILLS
+==================================================
+
+* Python
+* Java
+* SQL
+* HTML, CSS & JavaScript
+* Gitlab
+* AI Prompt Engineering
+* Problem-solving
+* Communication
+* Organization & Time Management
+
+==================================================
 EXPERIENCE
+==================================================
 
 Software Engineering Student
-WeThinkCode__ | 2023 — 2024
-Intensive training in full-stack software development, including Python, Java, and web technologies.
+WeThinkCode__ (2023 — 2024)
+- Intensive training in full-stack software development, including Python, Java, and web technologies.
 
 Quality Assurance Specialist
-FGRO- RED PTY LTD | 2021 — 2023
-Tracked, documented, and reported on quality levels. Evaluated agent productivity and ensured performance consistency. Analyzed calls to ensure compliance with company guidelines.
+FGRO- RED PTY LTD (2021 — 2023)
+- Tracked, documented, and reported on quality levels. Evaluated agent productivity and ensured performance consistency. Analyzed calls to ensure compliance with company guidelines.
 
 Customer Service, Collections & Sales Agent
-CCI | 2020 — 2021
-Handled inbound calls, promoted products and services, and assisted customers with payment issues to enhance customer experience.
+CCI (2020 — 2021)
+- Handled inbound calls, promoted products and services, and assisted customers with payment issues to enhance customer experience.
 
+==================================================
 EDUCATION
+==================================================
 
 Software Engineering
-WeThinkCode__ | 2023 - 2024
+WeThinkCode__
+2023 - 2024
 
 BSC(Microbiology, BioChemisty & Genetics)
-University Of Kwa-Zulu Natal | 2016 - Pending
-
-PROJECTS
-
-Resume_Gen
-Develop an intelligent resume generation system that creates customized, ATS-friendly Resumes are based on user inputs. Enhanced Requirements: Create a resume generator with these capabilities: Content generation based on user career information, Industry-specific keyword optimization, ATS compatibility checking, Multiple format export options (PDF, DOCX, HTML), Job description matching analysis. Implement at least 3 distinct visual templates with customization options. Include smart content suggestions based on job role/industry. Add a feedback loop that improves outputs based on user edits.
-Technologies: Next.js, Genkit AI, TailwindCSS, TypeScript
-Live Demo: https://studio--studio-6314929847-85136.us-central1.hosted.app/
-
-Full-Stack Web Development
-Developed and maintained various web applications using modern technologies, focusing on creating seamless and intuitive user experiences.
-Technologies: React, Node.js, PostgreSQL, JavaScript
-
-Software Development Lifecycle
-Experienced in the full software development lifecycle, including requirements gathering, design, implementation, testing, and deployment, utilizing Agile methodologies.
-Technologies: .NET, C#, Agile, Scrum
-
-Voice Assistant
-A voice-activated assistant application that can perform tasks and answer questions based on voice commands. It showcases natural language processing and voice recognition technologies.
-Technologies: Voice Recognition, NLP, AI, Web App
-Live Demo: https://echo-assist-28.lovable.app/
+University Of Kwa-Zulu Natal
+2016 - Pending
