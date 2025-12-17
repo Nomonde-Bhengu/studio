@@ -4,7 +4,7 @@ import { professionalBio, skills, experience, projects } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Book, Briefcase, Code, Eye, Github, Linkedin, Mail, Send, FileText, Phone, MapPin, Sparkles, Presentation, FileCheck2 } from 'lucide-react';
+import { Book, Briefcase, Code, Eye, Github, Linkedin, Mail, Send, FileText, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -181,48 +181,6 @@ export default function Home() {
                 </Card>
               );
             })}
-          </div>
-        </section>
-
-        <section id="ai-tools" className="py-16">
-          <h2 className="text-3xl font-bold mb-12 text-center">AI Tools</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="bg-secondary/50">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2"><FileText /> ATS Resume Builder</CardTitle>
-                <CardDescription>Generate an ATS-optimized resume tailored for AI/ML roles.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <Button asChild><Link href="/resume-builder">Get Started</Link></Button>
-              </CardContent>
-            </Card>
-            <Card className="bg-secondary/50">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2"><Linkedin /> LinkedIn Profile Generator</CardTitle>
-                <CardDescription>Craft a compelling LinkedIn profile optimized for AI/ML roles.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <Button asChild><Link href="/linkedin-profile">Get Started</Link></Button>
-              </CardContent>
-            </Card>
-            <Card className="bg-secondary/50">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2"><Presentation /> Presentation Generator</CardTitle>
-                <CardDescription>Generate a 7-minute presentation with voice-over from your notes.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <Button asChild><Link href="/presentation-generator">Get Started</Link></Button>
-              </CardContent>
-            </Card>
-             <Card className="bg-secondary/50">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2"><FileCheck2 /> Job Application Strategy</CardTitle>
-                <CardDescription>Track and analyze your job application performance.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <Button asChild><Link href="/job-strategy">View Dashboard</Link></Button>
-              </CardContent>
-            </Card>
           </div>
         </section>
 
