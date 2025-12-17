@@ -13,7 +13,7 @@ export const professionalBio = {
         email: "nomondebhenguu@gmail.com",
         phone: "0738467371",
         location: "Durban, South Africa",
-        linkedin: "https://www.linkedin.com/in/nomonde-bhengu-89bb94212",
+        linkedin: "https://www.linkedin.com/in/nomonde-bhengu-89bb94212/",
         github: "https://github.com/nomonde-bhengu",
     },
 };
@@ -79,6 +79,15 @@ export const projects = [
         liveDemoUrl: "#",
         githubUrl: "#",
     },
+    {
+        id: "4",
+        title: "Voice Assistant",
+        description: "A voice-activated assistant application that can perform tasks and answer questions based on voice commands. It showcases natural language processing and voice recognition technologies.",
+        tags: ["Voice Recognition", "NLP", "AI", "Web App"],
+        imagePlaceholderId: "project4",
+        liveDemoUrl: "https://echo-assist-28.lovable.app/",
+        githubUrl: "#",
+    }
 ];
 
 export const defaultResumeData: ATSResumeInput = {
