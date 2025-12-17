@@ -9,7 +9,7 @@ export const professionalBio = {
     careerObjectives: "To secure a challenging role as an AI/ML Engineer in a dynamic organization where I can apply my skills in deep learning, natural language processing, and computer vision to create cutting-edge products. I aim to grow with the company, take on new challenges, and eventually lead projects that are at the forefront of AI innovation.",
     contact: {
         email: "alex.doe@email.com",
-        linkedin: "https://linkedin.com/in/alexdoe",
+        linkedin: "https://www.linkedin.com/in/nomonde-bhengu-89bb94212",
         github: "https://github.com/alexdoe",
     },
 };
