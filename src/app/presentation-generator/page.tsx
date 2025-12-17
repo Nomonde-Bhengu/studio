@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useFormStatus } from 'react-dom';
 import { buildPresentation } from './actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -23,7 +23,7 @@ function SubmitButton() {
 }
 
 export default function PresentationGeneratorPage() {
-  const [state, formAction] = useFormState(buildPresentation, initialState);
+  const [state, formAction] = useActionState(buildPresentation, initialState);
   const { toast } = useToast();
   const [generatedScript, setGeneratedScript] = useState('');
   const [audioDataUri, setAudioDataUri] = useState('');

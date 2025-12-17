@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useFormStatus } from 'react-dom';
 import { buildLinkedInProfile, type LinkedInProfileOutput } from './actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -47,7 +47,7 @@ function ProfileSection({ title, content }: { title: string; content?: string })
 }
 
 export default function LinkedInProfilePage() {
-  const [state, formAction] = useFormState(buildLinkedInProfile, initialState);
+  const [state, formAction] = useActionState(buildLinkedInProfile, initialState);
   const { toast } = useToast();
   const [generatedProfile, setGeneratedProfile] = useState<LinkedInProfileOutput | null>(null);
 
