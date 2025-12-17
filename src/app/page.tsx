@@ -1,124 +1,158 @@
+'use client';
 import Image from 'next/image';
-import { professionalBio, skills, projects } from '@/lib/data';
+import { professionalBio, skills, projects, experience } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Progress } from '@/components/ui/progress';
-import { ArrowRight, Github, Linkedin, Mail } from 'lucide-react';
+import { Book, Briefcase, Eye, Github, Linkedin, Mail, Send, SquareArrowOutUpRight } from 'lucide-react';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Separator } from '@/components/ui/separator';
+import { useState } from 'react';
+import Header from '@/components/header';
 
 export default function Home() {
   const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
+  const [activeSection, setActiveSection] = useState('about');
+  
+  const navLinks = [
+    { name: 'About', section: 'about' },
+    { name: 'Resume', section: 'resume' },
+    { name: 'Portfolio', section: 'portfolio' },
+    { name: 'Contact', section: 'contact' },
+  ]
 
   return (
-    <div className="flex flex-col gap-12 md:gap-20 py-12">
-      <section id="hero" className="container text-center">
-        <Badge variant="outline" className="mb-4 text-sm">AI/ML Engineer</Badge>
-        <h1 className="font-headline text-4xl md:text-6xl font-bold tracking-tighter mb-4">
-          {professionalBio.name}
-        </h1>
-        <p className="max-w-2xl mx-auto text-lg text-muted-foreground mb-8">
-          {professionalBio.brandingStatement}
-        </p>
-        <div className="flex justify-center items-center gap-4">
-          <Button asChild>
-            <Link href="#projects">View My Work <ArrowRight className="ml-2" /></Link>
-          </Button>
-          <Button variant="outline" asChild>
-            <Link href="/resume-builder">Generate CV <ArrowRight className="ml-2" /></Link>
-          </Button>
-        </div>
-      </section>
-
-      <section id="about" className="container grid md:grid-cols-5 gap-12 items-start">
-        <div className="md:col-span-3">
-          <h2 className="text-3xl font-bold mb-4">About Me</h2>
-          <p className="text-muted-foreground leading-relaxed mb-4">
-            {professionalBio.about}
-          </p>
-          <h3 className="text-xl font-semibold mb-2">Career Objectives</h3>
-          <p className="text-muted-foreground leading-relaxed">
-            {professionalBio.careerObjectives}
-          </p>
-        </div>
-        <div className="md:col-span-2">
-          <h2 className="text-3xl font-bold mb-4">Skills</h2>
-          <div className="space-y-4">
-            {skills.map((skill) => (
-              <div key={skill.name}>
-                <div className="flex justify-between items-center mb-1">
-                  <span className="font-medium">{skill.name}</span>
-                  <span className="text-sm text-muted-foreground">{skill.level}%</span>
-                </div>
-                <Progress value={skill.level} aria-label={`${skill.name} proficiency`} />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" className="container">
-        <h2 className="text-3xl font-bold text-center mb-8">Featured Projects</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project) => {
-            const projectImage = getImage(project.imagePlaceholderId);
-            return (
-              <Card key={project.id} className="flex flex-col">
-                {projectImage && (
-                  <Image
-                    src={projectImage.imageUrl}
-                    alt={project.title}
-                    width={600}
-                    height={400}
-                    className="rounded-t-lg object-cover"
-                    data-ai-hint={projectImage.imageHint}
-                  />
-                )}
-                <CardHeader>
-                  <CardTitle>{project.title}</CardTitle>
-                  <div className="flex flex-wrap gap-2 pt-2">
-                    {project.tags.map(tag => <Badge key={tag} variant="secondary">{tag}</Badge>)}
-                  </div>
-                </CardHeader>
-                <CardContent className="flex-grow">
-                  <CardDescription>{project.description}</CardDescription>
-                </CardContent>
-                <CardFooter className="flex justify-between">
-                  <Button variant="outline" asChild>
-                    <Link href={project.liveDemoUrl} target="_blank">Live Demo</Link>
-                  </Button>
-                  <Button variant="ghost" asChild>
-                    <Link href={project.githubUrl} target="_blank">
-                      <Github className="mr-2"/> GitHub
-                    </Link>
-                  </Button>
-                </CardFooter>
-              </Card>
-            );
-          })}
-        </div>
-      </section>
-
-      <section id="contact" className="container text-center py-16">
-        <Card className="max-w-2xl mx-auto p-8">
-            <h2 className="text-3xl font-bold mb-4">Get In Touch</h2>
-            <p className="max-w-xl mx-auto text-muted-foreground mb-8">
-              I'm currently seeking new opportunities. Feel free to reach out for collaborations or just to say hi!
+    <>
+      <Header navLinks={navLinks} activeSection={activeSection} setActiveSection={setActiveSection}/>
+      <div className="p-4 sm:p-6 md:p-12 md:py-8 max-w-[75rem] mx-auto">
+        <article>
+          <section id="about" className="py-8 mb-16">
+            <h2 className="text-3xl font-bold mb-6 text-primary relative inline-block">
+              About Me
+              <span className="absolute bottom-[-5px] left-0 w-1/2 h-1 bg-primary"></span>
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-6 text-lg">
+              {professionalBio.about}
             </p>
-            <div className="flex justify-center items-center flex-wrap gap-6">
-              <a href={`mailto:${professionalBio.contact.email}`} className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Mail /> {professionalBio.contact.email}
-              </a>
-              <a href={professionalBio.contact.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Linkedin /> LinkedIn
-              </a>
-              <a href={professionalBio.contact.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Github /> GitHub
-              </a>
+             <h3 className="text-2xl font-semibold mb-4">Career Objectives</h3>
+            <p className="text-muted-foreground leading-relaxed text-lg">
+              {professionalBio.careerObjectives}
+            </p>
+          </section>
+          
+          <section id="resume" className="py-8 mb-16">
+            <h2 className="text-3xl font-bold mb-12 text-primary relative inline-block">
+              Resume
+              <span className="absolute bottom-[-5px] left-0 w-1/2 h-1 bg-primary"></span>
+            </h2>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div>
+                <h3 className="text-2xl font-bold mb-6 flex items-center gap-4">
+                  <Briefcase className="text-primary"/> Experience
+                </h3>
+                <ol className="relative border-l-2 border-primary/20 space-y-12">
+                  {experience.map((exp, index) => (
+                    <li key={index} className="ml-8">
+                       <span className="absolute flex items-center justify-center w-6 h-6 bg-primary/20 rounded-full -left-3 ring-4 ring-background">
+                        <Briefcase className="w-4 h-4 text-primary"/>
+                      </span>
+                      <h4 className="font-semibold text-lg">{exp.role}</h4>
+                      <p className="text-sm text-primary font-medium">{exp.company}</p>
+                      <p className="text-xs text-muted-foreground my-1">{exp.period}</p>
+                      <p className="text-muted-foreground text-sm">{exp.description}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-bold mb-6 flex items-center gap-4">
+                  <Book className="text-primary"/> Skills
+                </h3>
+                <ul className="flex flex-wrap gap-4">
+                  {skills.map((skill, index) => (
+                    <li key={index}>
+                      <Badge variant="secondary" className="text-md px-4 py-2 rounded-lg">{skill.name}</Badge>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-        </Card>
-      </section>
-    </div>
+
+          </section>
+
+          <section id="portfolio" className="py-8 mb-16">
+            <h2 className="text-3xl font-bold mb-12 text-primary relative inline-block">
+              Portfolio
+              <span className="absolute bottom-[-5px] left-0 w-1/2 h-1 bg-primary"></span>
+            </h2>
+            <div className="grid md:grid-cols-2 gap-8">
+              {projects.map((project) => {
+                const projectImage = getImage(project.imagePlaceholderId);
+                return (
+                  <Card key={project.id} className="bg-secondary/50 group flex flex-col overflow-hidden">
+                    <div className="relative overflow-hidden">
+                       {projectImage && (
+                        <Image
+                          src={projectImage.imageUrl}
+                          alt={project.title}
+                          width={600}
+                          height={400}
+                          className="rounded-t-lg object-cover transition-transform duration-300 group-hover:scale-105"
+                          data-ai-hint={projectImage.imageHint}
+                        />
+                      )}
+                      <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-4">
+                        <Button asChild variant="outline">
+                          <Link href={project.liveDemoUrl} target='_blank'>
+                            <Eye className="mr-2"/> View
+                          </Link>
+                        </Button>
+                         <Button asChild variant="outline">
+                          <Link href={project.githubUrl} target='_blank'>
+                            <Github className="mr-2"/> Source
+                          </Link>
+                        </Button>
+                      </div>
+                    </div>
+                    <CardHeader>
+                      <CardTitle>{project.title}</CardTitle>
+                      <div className="flex flex-wrap gap-2 pt-2">
+                        {project.tags.map(tag => <Badge key={tag} variant="outline">{tag}</Badge>)}
+                      </div>
+                    </CardHeader>
+                    <CardContent className="flex-grow">
+                      <CardDescription>{project.description}</CardDescription>
+                    </CardContent>
+                  </Card>
+                );
+              })}
+            </div>
+          </section>
+          
+          <section id="contact" className="py-8 mb-16">
+            <h2 className="text-3xl font-bold mb-12 text-primary relative inline-block">
+              Contact
+              <span className="absolute bottom-[-5px] left-0 w-1/2 h-1 bg-primary"></span>
+            </h2>
+            <Card className="p-8 bg-secondary/50">
+              <form className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <input type="text" placeholder="Full name" className="bg-background p-4 rounded-lg focus:ring-primary focus:ring-2 outline-none" required />
+                <input type="email" placeholder="Email address" className="bg-background p-4 rounded-lg focus:ring-primary focus:ring-2 outline-none" required />
+                <textarea placeholder="Your message" rows={5} className="md:col-span-2 bg-background p-4 rounded-lg focus:ring-primary focus:ring-2 outline-none" required></textarea>
+                <div className="md:col-span-2 flex justify-end">
+                   <Button type="submit" size="lg">
+                    <Send className="mr-2"/> Send Message
+                  </Button>
+                </div>
+              </form>
+            </Card>
+          </section>
+
+        </article>
+      </div>
+    </>
   );
 }
