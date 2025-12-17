@@ -16,7 +16,6 @@ const navLinks = [
     { name: 'About', section: 'about' },
     { name: 'Resume', section: 'resume' },
     { name: 'Portfolio', section: 'portfolio' },
-    { name: 'AI Tools', section: 'ai-tools' },
     { name: 'Contact', section: 'contact' },
 ];
 

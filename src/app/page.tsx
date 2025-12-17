@@ -4,39 +4,12 @@ import { professionalBio, skills, experience, projects } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Book, Briefcase, Code, Eye, Github, Linkedin, Mail, Send, FileText, BotMessageSquare, BarChart3, Phone, MapPin } from 'lucide-react';
+import { Book, Briefcase, Code, Eye, Github, Linkedin, Mail, Send, FileText, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Home() {
   const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
-
-  const aiTools = [
-    {
-      title: 'ATS Resume Builder',
-      description: 'Generate an ATS-friendly resume to get past automated screening.',
-      href: '/resume-builder',
-      icon: <FileText size={24} className="text-primary"/>
-    },
-    {
-      title: 'LinkedIn Profile Generator',
-      description: 'Craft a compelling LinkedIn profile that stands out to recruiters.',
-      href: '/linkedin-profile',
-      icon: <Linkedin size={24} className="text-primary"/>
-    },
-    {
-      title: 'Presentation AI',
-      description: 'Create engaging presentations with AI-generated scripts and narration.',
-      href: '/presentation-generator',
-      icon: <BotMessageSquare size={24} className="text-primary"/>
-    },
-    {
-      title: 'Job Strategy Dashboard',
-      description: 'Track your application progress and analyze your job search strategy.',
-      href: '/job-strategy',
-      icon: <BarChart3 size={24} className="text-primary"/>
-    }
-  ];
 
   return (
     <div className="p-4 sm:p-6 md:p-12 md:py-8 max-w-[75rem] mx-auto">
@@ -208,25 +181,6 @@ export default function Home() {
                 </Card>
               );
             })}
-          </div>
-        </section>
-        
-        <section id="ai-tools" className="py-16">
-          <h2 className="text-3xl font-bold mb-12 text-center">AI Career Tools</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            {aiTools.map((tool) => (
-              <Link key={tool.title} href={tool.href}>
-                <Card className="bg-secondary/50 hover:bg-secondary/70 transition-colors h-full">
-                  <CardHeader className="flex flex-row items-center gap-4">
-                    {tool.icon}
-                    <CardTitle className='text-xl'>{tool.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <CardDescription>{tool.description}</CardDescription>
-                  </CardContent>
-                </Card>
-              </Link>
-            ))}
           </div>
         </section>
 
