@@ -10,12 +10,14 @@ import {
 } from "@/components/ui/sheet"
 import { Button } from './ui/button';
 import { useEffect, useState } from 'react';
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './ui/dropdown-menu';
 
 const navLinks = [
     { name: 'Home', section: 'home' },
     { name: 'About', section: 'about' },
     { name: 'Resume', section: 'resume' },
     { name: 'Portfolio', section: 'portfolio' },
+    { name: 'AI Tools', section: 'ai-tools' },
     { name: 'Contact', section: 'contact' },
 ];
 
@@ -48,6 +50,54 @@ export default function Header() {
     setIsOpen(false);
     document.getElementById(section)?.scrollIntoView({ behavior: 'smooth' });
   };
+  
+  const renderNavLinks = (isMobile = false) => navLinks.map((item) => {
+    if (item.section === 'ai-tools') {
+      return (
+        <DropdownMenu key={item.name}>
+          <DropdownMenuTrigger
+            className={cn(
+              'transition-colors hover:text-primary',
+              activeSection.startsWith('ai-') ? 'text-primary' : 'text-foreground/80',
+              isMobile ? 'text-lg text-left w-full' : 'text-sm font-medium'
+            )}
+          >
+            {item.name}
+          </DropdownMenuTrigger>
+          <DropdownMenuContent>
+            <DropdownMenuItem asChild>
+              <Link href="/resume-builder">ATS Resume Builder</Link>
+            </DropdownMenuItem>
+            <DropdownMenuItem asChild>
+              <Link href="/linkedin-profile">LinkedIn Profile Generator</Link>
+            </DropdownMenuItem>
+            <DropdownMenuItem asChild>
+              <Link href="/presentation-generator">Presentation Generator</Link>
+            </DropdownMenuItem>
+             <DropdownMenuItem asChild>
+              <Link href="/job-strategy">Job Application Strategy</Link>
+            </DropdownMenuItem>
+          </DropdownMenuContent>
+        </DropdownMenu>
+      );
+    }
+    return (
+      <a
+        key={item.name}
+        href={`#${item.section}`}
+        onClick={(e) => handleNavClick(e, item.section)}
+        className={cn(
+          'transition-colors hover:text-primary',
+          activeSection === item.section ? 'text-primary' : 'text-foreground/80',
+          isMobile && activeSection === item.section && 'font-semibold',
+          isMobile && 'text-lg',
+          !isMobile && 'text-sm font-medium'
+        )}
+      >
+        {item.name}
+      </a>
+    );
+  });
 
   return (
     <header className={cn(
@@ -60,24 +110,10 @@ export default function Header() {
           <span className="text-xl font-bold sm:inline-block">Nomonde Bhengu</span>
         </Link>
         
-        {/* Desktop Navigation */}
-        <nav className="hidden md:flex gap-8 text-sm font-medium">
-          {navLinks.map((item) => (
-            <a
-              key={item.name}
-              href={`#${item.section}`}
-              onClick={(e) => handleNavClick(e, item.section)}
-              className={cn(
-                'transition-colors hover:text-primary',
-                 activeSection === item.section ? 'text-primary' : 'text-foreground/80'
-              )}
-            >
-              {item.name}
-            </a>
-          ))}
+        <nav className="hidden md:flex items-center gap-8">
+          {renderNavLinks()}
         </nav>
 
-        {/* Mobile Navigation */}
         <div className="md:hidden">
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
@@ -91,20 +127,8 @@ export default function Header() {
                 <BrainCircuit className="h-6 w-6 text-primary" />
                 <span className="font-bold">Nomonde Bhengu</span>
               </Link>
-              <nav className="flex flex-col gap-6 text-lg">
-                {navLinks.map((item) => (
-                  <a
-                    key={item.name}
-                    href={`#${item.section}`}
-                    onClick={(e) => handleNavClick(e, item.section)}
-                    className={cn(
-                      'transition-colors hover:text-primary',
-                       activeSection === item.section ? 'text-primary font-semibold' : 'text-foreground/80'
-                    )}
-                  >
-                    {item.name}
-                  </a>
-                ))}
+              <nav className="flex flex-col gap-6">
+                {renderNavLinks(true)}
               </nav>
             </SheetContent>
           </Sheet>
