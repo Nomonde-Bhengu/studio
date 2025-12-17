@@ -1,3 +1,4 @@
+
 import type { ATSResumeInput } from '@/ai/flows/ats-resume-generator';
 import type { LinkedInProfileInput } from '@/ai/flows/linkedin-profile-generator';
 import type { PresentationInput } from '@/ai/flows/presentation-generator';
@@ -53,8 +54,8 @@ export const experience = [
 export const projects = [
     {
         id: "1",
-        title: "AI-Powered Career Craft",
-        description: "A comprehensive platform that leverages AI to assist users in building their professional brand, from resume generation to LinkedIn profile optimization.",
+        title: "Resume_Gen",
+        description: "Develop an intelligent resume generation system that creates customized, ATS-friendly Resumes are based on user inputs. Enhanced Requirements: Create a resume generator with these capabilities: Content generation based on user career information, Industry-specific keyword optimization, ATS compatibility checking, Multiple format export options (PDF, DOCX, HTML), Job description matching analysis. Implement at least 3 distinct visual templates with customization options. Include smart content suggestions based on job role/industry. Add a feedback loop that improves outputs based on user edits.",
         tags: ["Next.js", "Genkit AI", "TailwindCSS", "TypeScript"],
         imagePlaceholderId: "project1",
         liveDemoUrl: "https://studio--studio-6314929847-85136.us-central1.hosted.app/",
