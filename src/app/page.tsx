@@ -30,9 +30,9 @@ export default function Home() {
                 </Link>
               </Button>
                <Button asChild variant="outline">
-                <Link href="#resume">
+                <a href="/resume.txt" download>
                   My Resume <FileText className="ml-2"/>
-                </Link>
+                </a>
               </Button>
             </div>
             <div className="flex pt-6 gap-4">
