@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "hero",
+      "description": "AI/ML developer hero image",
+      "imageUrl": "https://images.unsplash.com/photo-1677756119517-756a188d2d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxBSSUyMGRldmVsb3BlcnxlbnwwfHx8fDE3NjYyODIzODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "AI developer"
+    },
+    {
       "id": "project1",
       "description": "AI-Powered Career Craft project image",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlfGVufDB8fHx8MTc2NTg3ODM0Nnww&ixlib=rb-4.1.0&q=80&w=1080",

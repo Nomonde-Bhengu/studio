@@ -12,6 +12,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 
 export default function Home() {
   const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
+  const heroImage = getImage('hero');
 
   return (
     <div className="p-4 sm:p-6 md:p-12 md:py-8 max-w-[75rem] mx-auto">
@@ -65,9 +66,19 @@ export default function Home() {
           </div>
           <div className="md:w-1/2 mt-8 md:mt-0 flex justify-center">
             <div className="relative">
+              {heroImage && (
                 <div className="w-[250px] h-[250px] md:w-[400px] md:h-[400px] rounded-full bg-primary/20 border-8 border-primary/50 flex items-center justify-center overflow-hidden">
-                    <span className="text-8xl md:text-9xl font-bold text-primary">{professionalBio.name.split(' ').map(n => n[0]).join('')}</span>
+                    <Image
+                      src={heroImage.imageUrl}
+                      alt={heroImage.description}
+                      width={400}
+                      height={400}
+                      className="object-cover w-full h-full"
+                      data-ai-hint={heroImage.imageHint}
+                      priority
+                    />
                 </div>
+              )}
             </div>
           </div>
         </section>
