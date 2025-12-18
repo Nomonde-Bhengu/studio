@@ -17,8 +17,24 @@ export default function Home() {
   return (
     <div className="p-4 sm:p-6 md:p-12 md:py-8 max-w-[75rem] mx-auto">
       <article>
-        <section id="home" className="flex flex-col md:flex-row items-center justify-between min-h-[calc(100vh-80px)] py-16">
-          <div className="md:w-1/2 space-y-4">
+        <section 
+          id="home" 
+          className="relative flex flex-col items-center justify-center text-center min-h-[calc(100vh-80px)] py-16 overflow-hidden rounded-lg"
+        >
+          {heroImage && (
+            <Image
+              src={heroImage.imageUrl}
+              alt="Abstract background"
+              layout="fill"
+              objectFit="cover"
+              quality={100}
+              className="absolute inset-0 z-0"
+              data-ai-hint={heroImage.imageHint}
+              priority
+            />
+          )}
+          <div className="absolute inset-0 bg-background/80 z-10" />
+          <div className="relative z-20 space-y-4 max-w-3xl">
             <h1 className="text-4xl md:text-6xl font-bold">
               Hi, I'm <span className="text-primary">{professionalBio.name}</span>
             </h1>
@@ -26,7 +42,7 @@ export default function Home() {
             <p className="text-lg text-muted-foreground">
               {professionalBio.brandingStatement}
             </p>
-            <div className="flex gap-4 pt-4">
+            <div className="flex gap-4 pt-4 justify-center">
               <Button asChild>
                 <Link href="#contact">
                   Contact Me <Mail className="ml-2"/>
@@ -46,7 +62,7 @@ export default function Home() {
                 </DropdownMenuContent>
               </DropdownMenu>
             </div>
-            <div className="flex pt-6 gap-4">
+            <div className="flex pt-6 gap-4 justify-center">
                 <Button asChild variant="outline" size="icon">
                   <Link href={professionalBio.contact.linkedin} target="_blank">
                     <Linkedin size={18} />
@@ -63,28 +79,6 @@ export default function Home() {
                     </a>
                   </Button>
               </div>
-          </div>
-          <div className="md:w-1/2 mt-8 md:mt-0 flex justify-center">
-            <div className="relative">
-              {heroImage && (
-                <div className="relative w-[250px] h-[250px] md:w-[400px] md:h-[400px] rounded-full bg-primary/20 border-8 border-primary/50 flex items-center justify-center overflow-hidden">
-                  <Image
-                    src={heroImage.imageUrl}
-                    alt={heroImage.description}
-                    width={400}
-                    height={400}
-                    className="object-cover w-full h-full"
-                    data-ai-hint={heroImage.imageHint}
-                    priority
-                  />
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <span className="text-8xl md:text-9xl font-bold text-white/80" style={{ textShadow: '2px 2px 10px rgba(0,0,0,0.5)' }}>
-                      NB
-                    </span>
-                  </div>
-                </div>
-              )}
-            </div>
           </div>
         </section>
 
@@ -246,3 +240,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
