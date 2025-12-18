@@ -7,8 +7,8 @@ export const professionalBio = {
     name: "Nomonde Bhengu",
     title: "Software Engineer",
     brandingStatement: "Passionate about leveraging technology to solve complex problems and build innovative solutions.",
-    about: "I am an energetic, hardworking, and ambitious software engineering graduate with a strong commitment to problem-solving and driving positive change. I excel in team-oriented environments and I am equally capable of handling tasks independently.",
-    careerObjectives: "To obtain a challenging position as a Software Engineer where I can apply my skills in software development, problem-solving, and machine learning to contribute to innovative projects. I am eager to work with a talented team to build impactful products and continue to develop my expertise.",
+    about: "Hi, my name is Nomonde Bhengu! I'm an energetic, hardworking, and ambitious software engineering graduate from CAPACITI with a strong commitment to driving positive change. When I'm not coding, you can find me exploring the latest in AI, diving into a good book, or enjoying the vibrant culture of Durban. I thrive in team environments but I'm just as comfortable taking the lead on solo projects.",
+    careerObjectives: "To secure a challenging role as a Software Engineer where I can merge my skills in software development and problem-solving with my passion for AI and prompt engineering. I am eager to contribute to innovative projects, build impactful products with a talented team, and continuously advance my expertise in the AI space.",
     contact: {
         email: "nomondebhenguu@gmail.com",
         phone: "0738467371",
