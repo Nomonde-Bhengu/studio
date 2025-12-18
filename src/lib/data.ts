@@ -2,6 +2,8 @@
 import type { ATSResumeInput } from '@/ai/flows/ats-resume-generator';
 import type { LinkedInProfileInput } from '@/ai/flows/linkedin-profile-generator';
 import type { PresentationInput } from '@/ai/flows/presentation-generator';
+import { Bot, Briefcase, Code, Database, GitMerge, Languages, MessageSquare, Py, Settings, Shapes } from 'lucide-react';
+import React from 'react';
 
 export const professionalBio = {
     name: "Nomonde Bhengu",
@@ -19,15 +21,15 @@ export const professionalBio = {
 };
 
 export const skills = [
-    { name: "Python", level: 90 },
-    { name: "Java", level: 80 },
-    { name: "SQL", level: 88 },
-    { name: "HTML, CSS & JavaScript", level: 92 },
-    { name: "Gitlab", level: 85 },
-    { name: "AI Prompt Engineering", level: 80 },
-    { name: "Problem-solving", level: 95 },
-    { name: "Communication", level: 95 },
-    { name: "Organization & Time Management", level: 90 },
+    { name: "Python", level: 90, icon: React.createElement(Py) },
+    { name: "Java", level: 80, icon: React.createElement(Code) },
+    { name: "SQL", level: 88, icon: React.createElement(Database) },
+    { name: "HTML, CSS & JavaScript", level: 92, icon: React.createElement(Code) },
+    { name: "Gitlab", level: 85, icon: React.createElement(GitMerge) },
+    { name: "AI Prompt Engineering", level: 80, icon: React.createElement(Bot) },
+    { name: "Problem-solving", level: 95, icon: React.createElement(Shapes) },
+    { name: "Communication", level: 95, icon: React.createElement(MessageSquare) },
+    { name: "Organization & Time Management", level: 90, icon: React.createElement(Settings) },
 ];
 
 export const experience = [
@@ -137,5 +139,6 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
+
 
 

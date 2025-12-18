@@ -88,7 +88,10 @@ export default function Home() {
                 <ul className="flex flex-wrap gap-4">
                   {skills.map((skill, index) => (
                     <li key={index}>
-                      <Badge variant="secondary" className="text-md px-4 py-2 rounded-lg">{skill.name}</Badge>
+                      <Badge variant="secondary" className="text-md px-4 py-2 rounded-lg flex items-center gap-2">
+                        {skill.icon}
+                        {skill.name}
+                      </Badge>
                     </li>
                   ))}
                 </ul>
