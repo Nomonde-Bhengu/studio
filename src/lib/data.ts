@@ -95,6 +95,15 @@ export const projects = [
         imagePlaceholderId: "project4",
         liveDemoUrl: "https://echo-assist-28.lovable.app/",
         githubUrl: "#",
+    },
+    {
+        id: "5",
+        title: "Sector-Specific AI Prototype",
+        description: "A UI/UX prototype for a sector-specific AI application, designed in Figma. This project showcases the ability to design intuitive and user-friendly interfaces for complex AI-driven tools.",
+        tags: ["Figma", "UI/UX Design", "AI", "Prototyping"],
+        imagePlaceholderId: "project5",
+        liveDemoUrl: "https://www.figma.com/make/UTmGpiwbhjndIyioYnTSGH/Sector-Specific-AI-Prototype?p=f&fullscreen=1",
+        githubUrl: "#",
     }
 ];
 
