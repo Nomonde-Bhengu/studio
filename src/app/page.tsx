@@ -12,7 +12,6 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 
 export default function Home() {
   const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
-  const heroImage = getImage('hero');
 
   return (
     <div className="p-4 sm:p-6 md:p-12 md:py-8 max-w-[75rem] mx-auto">
@@ -21,19 +20,6 @@ export default function Home() {
           id="home" 
           className="relative flex flex-col items-center justify-center text-center min-h-[calc(100vh-80px)] py-16 overflow-hidden rounded-lg"
         >
-          {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt="Abstract background"
-              layout="fill"
-              objectFit="cover"
-              quality={100}
-              className="absolute inset-0 z-0"
-              data-ai-hint={heroImage.imageHint}
-              priority
-            />
-          )}
-          <div className="absolute inset-0 bg-background/80 z-10" />
           <div className="relative z-20 space-y-4 max-w-3xl">
             <h1 className="text-4xl md:text-6xl font-bold">
               Hi, I'm <span className="text-primary">{professionalBio.name}</span>

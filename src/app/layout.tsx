@@ -3,6 +3,8 @@ import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/header';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'CareerCraft AI',
@@ -14,6 +16,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
@@ -25,11 +28,26 @@ export default function RootLayout({
         />
       </head>
       <body className={cn('min-h-screen bg-background font-body antialiased')}>
-        <Header />
-        <main>
-          {children}
-        </main>
-        <Toaster />
+        {heroImage && (
+          <Image
+            src={heroImage.imageUrl}
+            alt="Abstract background"
+            layout="fill"
+            objectFit="cover"
+            quality={100}
+            className="absolute inset-0 z-0"
+            data-ai-hint={heroImage.imageHint}
+            priority
+          />
+        )}
+        <div className="absolute inset-0 bg-background/80 z-0" />
+        <div className="relative z-10">
+          <Header />
+          <main>
+            {children}
+          </main>
+          <Toaster />
+        </div>
       </body>
     </html>
   );
