@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
@@ -32,7 +33,7 @@ export default function RootLayout({
           <Image
             src={heroImage.imageUrl}
             alt="Abstract background"
-            layout="fill"
+            fill
             objectFit="cover"
             quality={100}
             className="absolute inset-0 z-0"

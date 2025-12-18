@@ -18,9 +18,9 @@ export default function Home() {
       <article>
         <section 
           id="home" 
-          className="relative flex flex-col items-center justify-center text-center min-h-[calc(100vh-80px)] py-16 overflow-hidden rounded-lg"
+          className="relative flex flex-col items-center justify-center text-center min-h-[calc(100vh-80px)] py-16"
         >
-          <div className="relative z-20 space-y-4 max-w-3xl">
+          <div className="relative z-10 space-y-4 max-w-3xl">
             <h1 className="text-4xl md:text-6xl font-bold">
               Hi, I'm <span className="text-primary">{professionalBio.name}</span>
             </h1>
