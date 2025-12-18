@@ -11,7 +11,6 @@ import {
 } from "@/components/ui/sheet"
 import { Button } from './ui/button';
 import { useEffect, useState } from 'react';
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './ui/dropdown-menu';
 
 const navLinks = [
     { name: 'Home', section: 'home' },
@@ -19,7 +18,6 @@ const navLinks = [
     { name: 'Resume', section: 'resume' },
     { name: 'Projects', section: 'projects' },
     { name: 'Contact', section: 'contact' },
-    { name: 'AI Tools', section: 'ai-tools' },
 ];
 
 export default function Header() {
@@ -53,35 +51,6 @@ export default function Header() {
   };
   
   const renderNavLinks = (isMobile = false) => navLinks.map((item) => {
-    if (item.section === 'ai-tools') {
-      return (
-        <DropdownMenu key={item.name}>
-          <DropdownMenuTrigger
-            className={cn(
-              'transition-colors hover:text-primary',
-              activeSection.startsWith('ai-') ? 'text-primary' : 'text-foreground/80',
-              isMobile ? 'text-lg text-left w-full' : 'text-sm font-medium'
-            )}
-          >
-            {item.name}
-          </DropdownMenuTrigger>
-          <DropdownMenuContent>
-            <DropdownMenuItem asChild>
-              <Link href="/resume-builder">ATS Resume Builder</Link>
-            </DropdownMenuItem>
-            <DropdownMenuItem asChild>
-              <Link href="/linkedin-profile">LinkedIn Profile Generator</Link>
-            </DropdownMenuItem>
-            <DropdownMenuItem asChild>
-              <Link href="/presentation-generator">Presentation Generator</Link>
-            </DropdownMenuItem>
-             <DropdownMenuItem asChild>
-              <Link href="/job-strategy">Job Application Strategy</Link>
-            </DropdownMenuItem>
-          </DropdownMenuContent>
-        </DropdownMenu>
-      );
-    }
     return (
       <a
         key={item.name}
@@ -138,5 +107,3 @@ export default function Header() {
     </header>
   );
 }
-
-    
