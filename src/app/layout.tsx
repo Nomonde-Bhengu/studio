@@ -34,7 +34,7 @@ export default function RootLayout({
             src={heroImage.imageUrl}
             alt="Abstract background"
             fill
-            objectFit="cover"
+            style={{objectFit: 'cover'}}
             quality={100}
             className="absolute inset-0 z-0"
             data-ai-hint={heroImage.imageHint}
@@ -42,9 +42,9 @@ export default function RootLayout({
           />
         )}
         <div className="absolute inset-0 bg-background/80 z-0" />
-        <div className="relative z-10">
+        <div className="relative z-10 flex flex-col min-h-screen">
           <Header />
-          <main>
+          <main className="flex-grow">
             {children}
           </main>
           <Toaster />
