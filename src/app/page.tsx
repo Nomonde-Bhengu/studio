@@ -24,7 +24,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-6xl font-bold">
               Hi, I'm <span className="text-primary">{professionalBio.name}</span>
             </h1>
-            <p className="text-xl md:text-2xl text-muted-foreground">{professionalBio.title}</p>
+            <p className="text-xl md:text-2xl text-muted-foreground">{professionalBio.title} | CAPACITI Candidate</p>
             <p className="text-lg text-muted-foreground">
               {professionalBio.brandingStatement}
             </p>
