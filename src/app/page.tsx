@@ -1,3 +1,4 @@
+
 'use client';
 import Image from 'next/image';
 import { professionalBio, skills, experience, projects } from '@/lib/data';
@@ -7,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Book, Briefcase, Code, Eye, Github, Linkedin, Mail, Send, FileText, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 
 export default function Home() {
   const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
@@ -29,11 +31,19 @@ export default function Home() {
                   Contact Me <Mail className="ml-2"/>
                 </Link>
               </Button>
-               <Button asChild variant="outline">
-                <a href="/resume.txt" download="Nomonde-Bhengu-Resume.txt">
-                  My Resume <FileText className="ml-2"/>
-                </a>
-              </Button>
+               <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline">My Resume <FileText className="ml-2"/></Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent>
+                  <DropdownMenuItem asChild>
+                    <a href="/resume.txt" download="Nomonde-Bhengu-Resume.txt">Download as .txt</a>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                     <a href="/resume.pdf" download="Nomonde-Bhengu-Resume.pdf">Download as .pdf</a>
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
             </div>
             <div className="flex pt-6 gap-4">
                 <Button asChild variant="outline" size="icon">
@@ -138,8 +148,8 @@ export default function Home() {
             </div>
           </section>
 
-        <section id="portfolio" className="py-16">
-          <h2 className="text-3xl font-bold mb-12 text-center">Portfolio</h2>
+        <section id="projects" className="py-16">
+          <h2 className="text-3xl font-bold mb-12 text-center">Projects</h2>
           <div className="grid md:grid-cols-2 gap-8">
             {projects.map((project) => {
               const projectImage = getImage(project.imagePlaceholderId);
