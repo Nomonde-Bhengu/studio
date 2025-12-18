@@ -19,6 +19,7 @@ const navLinks = [
     { name: 'Resume', section: 'resume' },
     { name: 'Projects', section: 'projects' },
     { name: 'Contact', section: 'contact' },
+    { name: 'AI Tools', section: 'ai-tools' },
 ];
 
 export default function Header() {
@@ -137,3 +138,5 @@ export default function Header() {
     </header>
   );
 }
+
+    
