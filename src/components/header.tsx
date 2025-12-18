@@ -11,8 +11,10 @@ import {
 } from "@/components/ui/sheet"
 import { Button } from './ui/button';
 import { useEffect, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './ui/dropdown-menu';
 
-const navLinks = [
+const mainNavLinks = [
     { name: 'Home', section: 'home' },
     { name: 'About', section: 'about' },
     { name: 'Resume', section: 'resume' },
@@ -20,37 +22,52 @@ const navLinks = [
     { name: 'Contact', section: 'contact' },
 ];
 
+const aiToolsLinks = [
+  { name: 'Resume Builder', href: '/resume-builder' },
+  { name: 'LinkedIn Profile', href: '/linkedin-profile' },
+  { name: 'Presentation Generator', href: '/presentation-generator' },
+  { name: 'Job Strategy', href: '/job-strategy' },
+]
+
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const [isScrolled, setIsScrolled] = useState(false);
+  const pathname = usePathname();
+  const isMainPage = pathname === '/';
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
 
-      let currentSection = 'home';
-      navLinks.forEach(link => {
-        const section = document.getElementById(link.section);
-        if (section && window.scrollY >= section.offsetTop - 100) {
-          currentSection = link.section;
-        }
-      });
-      setActiveSection(currentSection);
+      if (isMainPage) {
+        let currentSection = 'home';
+        mainNavLinks.forEach(link => {
+          const section = document.getElementById(link.section);
+          if (section && window.scrollY >= section.offsetTop - 100) {
+            currentSection = link.section;
+          }
+        });
+        setActiveSection(currentSection);
+      }
     };
 
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [isMainPage]);
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, section: string) => {
     e.preventDefault();
     setActiveSection(section);
     setIsOpen(false);
-    document.getElementById(section)?.scrollIntoView({ behavior: 'smooth' });
+    if (isMainPage) {
+      document.getElementById(section)?.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      window.location.href = `/#${section}`;
+    }
   };
   
-  const renderNavLinks = (isMobile = false) => navLinks.map((item) => {
+  const renderMainLinks = (isMobile = false) => mainNavLinks.map((item) => {
     return (
       <a
         key={item.name}
@@ -58,8 +75,7 @@ export default function Header() {
         onClick={(e) => handleNavClick(e, item.section)}
         className={cn(
           'transition-colors hover:text-primary',
-          activeSection === item.section ? 'text-primary' : 'text-foreground/80',
-          isMobile && activeSection === item.section && 'font-semibold',
+          isMainPage && activeSection === item.section ? 'text-primary' : 'text-foreground/80',
           isMobile && 'text-lg',
           !isMobile && 'text-sm font-medium'
         )}
@@ -68,6 +84,26 @@ export default function Header() {
       </a>
     );
   });
+
+  const renderAIToolsLinks = (isMobile = false) => (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="ghost" className={cn(
+          'transition-colors hover:text-primary',
+           !isMainPage && pathname.startsWith('/#') ? 'text-primary' : 'text-foreground/80',
+           isMobile && 'text-lg w-full justify-start',
+           !isMobile && 'text-sm font-medium'
+        )}>AI Tools</Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent>
+        {aiToolsLinks.map(link => (
+          <DropdownMenuItem key={link.name} asChild>
+            <Link href={link.href}>{link.name}</Link>
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
 
   return (
     <header className={cn(
@@ -81,7 +117,8 @@ export default function Header() {
         </Link>
         
         <nav className="hidden md:flex items-center gap-8">
-          {renderNavLinks()}
+          {renderMainLinks()}
+          {renderAIToolsLinks()}
         </nav>
 
         <div className="md:hidden">
@@ -98,7 +135,8 @@ export default function Header() {
                 <span className="font-bold">Nomonde Bhengu</span>
               </Link>
               <nav className="flex flex-col gap-6">
-                {renderNavLinks(true)}
+                {renderMainLinks(true)}
+                {renderAIToolsLinks(true)}
               </nav>
             </SheetContent>
           </Sheet>
