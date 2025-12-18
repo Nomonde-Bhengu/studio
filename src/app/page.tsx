@@ -67,16 +67,21 @@ export default function Home() {
           <div className="md:w-1/2 mt-8 md:mt-0 flex justify-center">
             <div className="relative">
               {heroImage && (
-                <div className="w-[250px] h-[250px] md:w-[400px] md:h-[400px] rounded-full bg-primary/20 border-8 border-primary/50 flex items-center justify-center overflow-hidden">
-                    <Image
-                      src={heroImage.imageUrl}
-                      alt={heroImage.description}
-                      width={400}
-                      height={400}
-                      className="object-cover w-full h-full"
-                      data-ai-hint={heroImage.imageHint}
-                      priority
-                    />
+                <div className="relative w-[250px] h-[250px] md:w-[400px] md:h-[400px] rounded-full bg-primary/20 border-8 border-primary/50 flex items-center justify-center overflow-hidden">
+                  <Image
+                    src={heroImage.imageUrl}
+                    alt={heroImage.description}
+                    width={400}
+                    height={400}
+                    className="object-cover w-full h-full"
+                    data-ai-hint={heroImage.imageHint}
+                    priority
+                  />
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <span className="text-8xl md:text-9xl font-bold text-white/80" style={{ textShadow: '2px 2px 10px rgba(0,0,0,0.5)' }}>
+                      NB
+                    </span>
+                  </div>
                 </div>
               )}
             </div>
