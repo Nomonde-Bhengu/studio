@@ -32,6 +32,12 @@ export const skills = [
 
 export const experience = [
     {
+        role: "AI & Machine Learning Developer / Digital Content Associate",
+        company: "CAPACITI",
+        period: "2025 - present",
+        description: "Engaged in developing AI and machine learning solutions and creating digital content to support various projects."
+    },
+    {
         role: "Software Engineering Student",
         company: "WeThinkCode__",
         period: "2023 — 2024",
@@ -131,4 +137,5 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
+
 
