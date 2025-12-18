@@ -29,19 +29,20 @@ export default function RootLayout({
         />
       </head>
       <body className={cn('min-h-screen bg-background font-body antialiased')}>
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt="Abstract background"
-            fill
-            style={{objectFit: 'cover'}}
-            quality={100}
-            className="absolute inset-0 z-0"
-            data-ai-hint={heroImage.imageHint}
-            priority
-          />
-        )}
-        <div className="absolute inset-0 bg-background/80 z-0" />
+        <div className="fixed inset-0 z-0">
+          {heroImage && (
+            <Image
+              src={heroImage.imageUrl}
+              alt="Abstract background"
+              fill
+              style={{objectFit: 'cover'}}
+              quality={100}
+              data-ai-hint={heroImage.imageHint}
+              priority
+            />
+          )}
+          <div className="absolute inset-0 bg-background/80" />
+        </div>
         <div className="relative z-10 flex flex-col min-h-screen">
           <Header />
           <main className="flex-grow">
