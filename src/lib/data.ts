@@ -2,7 +2,7 @@
 import type { ATSResumeInput } from '@/ai/flows/ats-resume-generator';
 import type { LinkedInProfileInput } from '@/ai/flows/linkedin-profile-generator';
 import type { PresentationInput } from '@/ai/flows/presentation-generator';
-import { Bot, Briefcase, Code, Database, GitMerge, Languages, MessageSquare, Py, Settings, Shapes } from 'lucide-react';
+import { Bot, Briefcase, Code, Database, GitMerge, Languages, MessageSquare, Settings, Shapes } from 'lucide-react';
 import React from 'react';
 
 export const professionalBio = {
@@ -21,7 +21,7 @@ export const professionalBio = {
 };
 
 export const skills = [
-    { name: "Python", level: 90, icon: React.createElement(Py) },
+    { name: "Python", level: 90, icon: React.createElement(Code) },
     { name: "Java", level: 80, icon: React.createElement(Code) },
     { name: "SQL", level: 88, icon: React.createElement(Database) },
     { name: "HTML, CSS & JavaScript", level: 92, icon: React.createElement(Code) },
@@ -139,6 +139,3 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
-
-
-
