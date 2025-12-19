@@ -14,13 +14,13 @@
     },
     {
       "id": "project2",
-      "description": "E-commerce Recommendation System project image",
+      "description": "Full-Stack Web Development project image",
       "imageUrl": "https://images.unsplash.com/photo-1665686377065-08ba896d16fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvbmxpbmUlMjBzaG9wcGluZ3xlbnwwfHx8fDE3NjU4NTY0OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "online shopping"
     },
     {
       "id": "project3",
-      "description": "Autonomous Drone Navigation project image",
+      "description": "Software Development Lifecycle project image",
       "imageUrl": "https://images.unsplash.com/photo-1574419858721-d935a1bd75ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZHJvbmUlMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc2NTk1NjI2Nnww&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "drone technology"
     },
