@@ -75,7 +75,7 @@ export const projects = [
         description: "A conversational AI chatbot built with Google Dialogflow, designed to handle user inquiries and provide automated assistance in a seamless, natural way.",
         tags: ["Dialogflow", "Chatbot", "AI", "Google Cloud"],
         imagePlaceholderId: "project_mochat",
-        liveDemoUrl: "https://dialogflow.cloud.google.com/#/agent/mo-chatbot-wqt9/integrations",
+        liveDemoUrl: "https://capeitinitiative.sharepoint.com/:v:/s/KZN_Service_DeskAI_Oct2025-TrioTech/IQCzJ0RJK0cORIxx8ifOB7xNATxixO7ENbw8WZcExYWcqNc?e=yxsBfB",
         githubUrl: "#",
     },
     {
