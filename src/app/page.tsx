@@ -43,7 +43,7 @@ export default function Home() {
                     <a href="/resume.txt" download="Nomonde-Bhengu-Resume.txt">Download as .txt</a>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                     <a href="/resume.pdf" download="Nomonde-Bhengu-Resume.pdf">Download as .pdf</a>
+                     <Link href="/resume">Download as .pdf</Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
