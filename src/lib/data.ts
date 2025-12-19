@@ -93,7 +93,7 @@ export const projects = [
         description: "A voice-activated assistant application that can perform tasks and answer questions based on voice commands. It showcases natural language processing and voice recognition technologies.",
         tags: ["Voice Recognition", "NLP", "AI", "Web App"],
         imagePlaceholderId: "project4",
-        liveDemoUrl: "https://echo-assist-28.lovable.app/",
+        liveDemoUrl: "https://capeitinitiative-my.sharepoint.com/:v:/g/personal/atiyyah_sathar_capaciti_org_za/IQCuGfzulfeSRopbl9gTjEniAXnBnY-_baCGYeG1pn_JpEA?e=jzwqYe",
         githubUrl: "https://github.com/Gugu-git-tech/voice-aid-ally",
     },
     {
