@@ -94,7 +94,7 @@ export const projects = [
         tags: ["Voice Recognition", "NLP", "AI", "Web App"],
         imagePlaceholderId: "project4",
         liveDemoUrl: "https://echo-assist-28.lovable.app/",
-        githubUrl: "#",
+        githubUrl: "https://github.com/Gugu-git-tech/voice-aid-ally",
     },
     {
         id: "5",
@@ -148,3 +148,4 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
+
