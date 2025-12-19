@@ -8,7 +8,7 @@
 
 ## 1. Introduction
 
-Portfolio is a modern, AI-enhanced personal portfolio and career development platform designed to help professionals showcase their skills while leveraging artificial intelligence to streamline the job application process.
+"Nomonde's Portfolio" is a modern, AI-enhanced personal portfolio and career development platform designed to help professionals showcase their skills while leveraging artificial intelligence to streamline the job application process.
 
 The project combines a responsive personal portfolio with a suite of AI-driven career tools, demonstrating proficiency in full-stack web development, AI integration, and user-centered design.
 
@@ -120,7 +120,7 @@ The application follows a modular architecture:
 
 ## 11. Conclusion
 
-The Portfolio project demonstrates the practical application of modern web technologies and generative AI to solve real-world career challenges. It highlights strong skills in frontend development, AI integration, system design, and deployment using Firebase.
+The "Nomonde's Portfolio" project demonstrates the practical application of modern web technologies and generative AI to solve real-world career challenges. It highlights strong skills in frontend development, AI integration, system design, and deployment using Firebase.
 
 ## 12. Author
 
