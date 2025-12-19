@@ -2,7 +2,7 @@
 import type { ATSResumeInput } from '@/ai/flows/ats-resume-generator';
 import type { LinkedInProfileInput } from '@/ai/flows/linkedin-profile-generator';
 import type { PresentationInput } from '@/ai/flows/presentation-generator';
-import { Bot, Briefcase, Code, Database, GitMerge, Languages, MessageSquare, Settings, Shapes } from 'lucide-react';
+import { Bot, Code, Database, GitMerge, MessageSquare, Settings, Shapes } from 'lucide-react';
 import React from 'react';
 
 export const professionalBio = {
@@ -71,11 +71,11 @@ export const projects = [
     },
     {
         id: "2",
-        title: "Full-Stack Web Development",
-        description: "Developed and maintained various web applications using modern technologies, focusing on creating seamless and intuitive user experiences.",
-        tags: ["React", "Node.js", "PostgreSQL", "JavaScript"],
-        imagePlaceholderId: "project2",
-        liveDemoUrl: "#",
+        title: "Mo-Chat",
+        description: "A conversational AI chatbot built with Google Dialogflow, designed to handle user inquiries and provide automated assistance in a seamless, natural way.",
+        tags: ["Dialogflow", "Chatbot", "AI", "Google Cloud"],
+        imagePlaceholderId: "project_mochat",
+        liveDemoUrl: "https://dialogflow.cloud.google.com/#/agent/mo-chatbot-wqt9/integrations",
         githubUrl: "#",
     },
     {
@@ -148,4 +148,3 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
-
