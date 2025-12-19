@@ -9,7 +9,7 @@ export const professionalBio = {
     name: "Nomonde Bhengu",
     title: "Software Engineer",
     brandingStatement: "Passionate about leveraging technology to solve complex problems and build innovative solutions.",
-    about: "Hi, my name is Nomonde Bhengu! I'm an energetic, hardworking, and ambitious software engineering graduate from WeThinkCode__ and CAPACITI. When I'm not coding, you can find me exploring the latest in AI, diving into a good book, or enjoying the vibrant culture of Durban. I thrive in team environments but I'm just as comfortable taking the lead on solo projects.",
+    about: "Hi, my name is Nomonde Bhengu! I'm an energetic, hardworking, and ambitious software engineering graduate from WeThinkCode__ and currently a CAPACITI candidate. When I'm not coding, you can find me exploring the latest in AI, diving into a good book, or enjoying the vibrant culture of Durban. I thrive in team environments but I'm just as comfortable taking the lead on solo projects.",
     careerObjectives: "To secure a challenging role as a Software Engineer where I can merge my skills in software development and problem-solving with my passion for AI and prompt engineering. I am eager to contribute to innovative projects, build impactful products with a talented team, and continuously advance my expertise in the AI space.",
     contact: {
         email: "nomondebhenguu@gmail.com",
@@ -143,3 +143,4 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
+
