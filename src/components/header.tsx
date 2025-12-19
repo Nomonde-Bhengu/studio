@@ -12,7 +12,6 @@ import {
 import { Button } from './ui/button';
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './ui/dropdown-menu';
 
 const mainNavLinks = [
     { name: 'Home', section: 'home' },
@@ -21,13 +20,6 @@ const mainNavLinks = [
     { name: 'Projects', section: 'projects' },
     { name: 'Contact', section: 'contact' },
 ];
-
-const aiToolsLinks = [
-  { name: 'Resume Builder', href: '/resume-builder' },
-  { name: 'LinkedIn Profile', href: '/linkedin-profile' },
-  { name: 'Presentation Generator', href: '/presentation-generator' },
-  { name: 'Job Strategy', href: '/job-strategy' },
-]
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -85,26 +77,6 @@ export default function Header() {
     );
   });
 
-  const renderAIToolsLinks = (isMobile = false) => (
-    <DropdownMenu>
-      <DropdownMenuTrigger asChild>
-        <Button variant="ghost" className={cn(
-          'transition-colors hover:text-primary',
-           !isMainPage && pathname.startsWith('/#') ? 'text-primary' : 'text-foreground/80',
-           isMobile && 'text-lg w-full justify-start',
-           !isMobile && 'text-sm font-medium'
-        )}>AI Tools</Button>
-      </DropdownMenuTrigger>
-      <DropdownMenuContent>
-        {aiToolsLinks.map(link => (
-          <DropdownMenuItem key={link.name} asChild>
-            <Link href={link.href}>{link.name}</Link>
-          </DropdownMenuItem>
-        ))}
-      </DropdownMenuContent>
-    </DropdownMenu>
-  );
-
   return (
     <header className={cn(
       "sticky top-0 z-50 w-full transition-all duration-300",
@@ -118,7 +90,6 @@ export default function Header() {
         
         <nav className="hidden md:flex items-center gap-8">
           {renderMainLinks()}
-          {renderAIToolsLinks()}
         </nav>
 
         <div className="md:hidden">
@@ -136,7 +107,6 @@ export default function Header() {
               </Link>
               <nav className="flex flex-col gap-6">
                 {renderMainLinks(true)}
-                {renderAIToolsLinks(true)}
               </nav>
             </SheetContent>
           </Sheet>
