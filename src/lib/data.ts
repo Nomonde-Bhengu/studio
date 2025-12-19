@@ -66,6 +66,7 @@ export const projects = [
         description: "Develop an intelligent resume generation system that creates customized, ATS-friendly Resumes are based on user inputs. Enhanced Requirements: Create a resume generator with these capabilities: Content generation based on user career information, Industry-specific keyword optimization, ATS compatibility checking, Multiple format export options (PDF, DOCX, HTML), Job description matching analysis. Implement at least 3 distinct visual templates with customization options. Include smart content suggestions based on job role/industry. Add a feedback loop that improves outputs based on user edits.",
         tags: ["Next.js", "Genkit AI", "TailwindCSS", "TypeScript"],
         imagePlaceholderId: "project1",
+        viewUrl: "#",
         liveDemoUrl: "https://studio--studio-6314929847-85136.us-central1.hosted.app/",
         githubUrl: "#",
     },
@@ -75,6 +76,7 @@ export const projects = [
         description: "A conversational AI chatbot built with Google Dialogflow, designed to handle user inquiries and provide automated assistance in a seamless, natural way.",
         tags: ["Dialogflow", "Chatbot", "AI", "Google Cloud"],
         imagePlaceholderId: "project_mochat",
+        viewUrl: "#",
         liveDemoUrl: "https://capeitinitiative.sharepoint.com/:v:/s/KZN_Service_DeskAI_Oct2025-TrioTech/IQCzJ0RJK0cORIxx8ifOB7xNATxixO7ENbw8WZcExYWcqNc?e=yxsBfB",
         githubUrl: "https://github.com/Nomonde-Bhengu/Mo-Chat-Chatbot",
     },
@@ -84,6 +86,7 @@ export const projects = [
         description: "A voice-activated assistant application that can perform tasks and answer questions based on voice commands. It showcases natural language processing and voice recognition technologies.",
         tags: ["Voice Recognition", "NLP", "AI", "Web App"],
         imagePlaceholderId: "project4",
+        viewUrl: "https://capeitinitiative.sharepoint.com/:u:/s/KZN_Service_DeskAI_Oct2025-TrioTech/IQALbNjprc8JQakqVbSOqxYyAQ57gdThEHJN_rLwNgkTLTk?e=BhhMeF",
         liveDemoUrl: "https://capeitinitiative-my.sharepoint.com/:v:/g/personal/atiyyah_sathar_capaciti_org_za/IQCuGfzulfeSRopbl9gTjEniAXnBnY-_baCGYeG1pn_JpEA?e=jzwqYe",
         githubUrl: "https://github.com/Gugu-git-tech/voice-aid-ally",
     },
@@ -93,6 +96,7 @@ export const projects = [
         description: "A UI/UX prototype for a sector-specific AI application, designed in Figma. This project showcases the ability to design intuitive and user-friendly interfaces for complex AI-driven tools.",
         tags: ["Figma", "UI/UX Design", "AI", "Prototyping"],
         imagePlaceholderId: "project5",
+        viewUrl: "#",
         liveDemoUrl: "https://www.figma.com/make/UTmGpiwbhjndIyioYnTSGH/Sector-Specific-AI-Prototype?p=f&fullscreen=1",
         githubUrl: "#",
     }
@@ -110,7 +114,7 @@ export const defaultResumeData: ATSResumeInput = {
         title: e.role,
         company: e.company,
         startDate: e.period.split(' — ')[0],
-        endDate: e.period.split(' — ')[1] || 'present',
+        endDate: e.period.split(' — ')[1] || 'Present',
         description: e.description,
     })),
     projects: projects.map(p => ({
@@ -139,5 +143,3 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
-
-

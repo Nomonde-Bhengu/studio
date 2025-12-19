@@ -167,7 +167,7 @@ export default function Home() {
                     )}
                     <div className="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-4">
                       <Button asChild variant="outline">
-                        <Link href={project.liveDemoUrl} target='_blank'>
+                        <Link href={project.viewUrl} target='_blank'>
                           <Eye className="mr-2"/> View
                         </Link>
                       </Button>
