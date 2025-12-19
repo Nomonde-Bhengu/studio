@@ -76,7 +76,7 @@ export const projects = [
         tags: ["Dialogflow", "Chatbot", "AI", "Google Cloud"],
         imagePlaceholderId: "project_mochat",
         liveDemoUrl: "https://capeitinitiative.sharepoint.com/:v:/s/KZN_Service_DeskAI_Oct2025-TrioTech/IQCzJ0RJK0cORIxx8ifOB7xNATxixO7ENbw8WZcExYWcqNc?e=yxsBfB",
-        githubUrl: "#",
+        githubUrl: "https://github.com/Nomonde-Bhengu/Mo-Chat-Chatbot",
     },
     {
         id: "3",
