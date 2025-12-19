@@ -68,7 +68,7 @@ export const projects = [
         imagePlaceholderId: "project1",
         viewUrl: "https://6000-firebase-studio-1764228097689.cluster-4xpux6pqdzhrktbhjf2cumyqtg.cloudworkstations.dev/",
         liveDemoUrl: "https://studio--studio-6314929847-85136.us-central1.hosted.app/",
-        githubUrl: "#",
+        githubUrl: "https://github.com/nomonde-bhengu",
     },
     {
         id: "2",
@@ -98,7 +98,7 @@ export const projects = [
         imagePlaceholderId: "project5",
         viewUrl: "https://www.figma.com/make/UTmGpiwbhjndIyioYnTSGH/Sector-Specific-AI-Prototype?p=f&fullscreen=1",
         liveDemoUrl: "https://www.figma.com/make/UTmGpiwbhjndIyioYnTSGH/Sector-Specific-AI-Prototype?p=f&fullscreen=1",
-        githubUrl: "#",
+        githubUrl: "https://github.com/nomonde-bhengu",
     }
 ];
 
@@ -143,4 +143,3 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
-

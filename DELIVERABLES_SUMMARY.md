@@ -1,7 +1,7 @@
 # Project Deliverables Summary
 
 **Candidate:** Nomonde Bhengu
-**Portfolio:** CareerCraft AI
+**Portfolio:** Nomonde's Portfolio
 
 ---
 
@@ -23,7 +23,7 @@ My GitHub profile is curated to highlight my most significant and relevant proje
 
 -   **GitHub Profile:** [https://github.com/nomonde-bhengu](https://github.com/nomonde-bhengu)
 -   **Pinned Repositories Include:**
-    -   **CareerCraft AI:** The source code for my main portfolio website.
+    -   **Nomonde's Portfolio:** The source code for my main portfolio website.
     -   **Mo-Chat:** A conversational AI chatbot built with Google Dialogflow.
     -   **Voice Assistant:** A voice-activated assistant application showcasing NLP.
 
@@ -47,7 +47,7 @@ A concise and engaging 7-minute presentation designed to provide a comprehensive
 
 -   **Content Covered:**
     -   **Personal Introduction:** My background and journey into software engineering.
-    -   **Project Highlights:** Technical deep-dives into key projects like CareerCraft AI and Mo-Chat, explaining the architecture and challenges.
+    -   **Project Highlights:** Technical deep-dives into key projects like this portfolio and Mo-Chat, explaining the architecture and challenges.
     -   **Capstone Functionality:** A demonstration of the core features of my capstone project.
     -   **Future Plans:** My goals for future learning and professional development in the AI field.
 -   **Access:** The presentation script and audio can be generated via the [Presentation Generator](https://studio--studio-6314929847-85136.us-central1.hosted.app/presentation-generator) tool on my portfolio site.

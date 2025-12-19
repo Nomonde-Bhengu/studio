@@ -1,4 +1,4 @@
-# CareerCraft AI: Official Project Documentation
+# Nomonde's Portfolio: AI-Powered Career Development & Personal Portfolio Platform
 
 **Author:** Nomonde Bhengu
 **Version:** 1.0.0
@@ -8,59 +8,58 @@
 
 ## 1. Introduction
 
-CareerCraft AI is a modern, AI-enhanced personal portfolio and career development platform. It is designed not only to showcase a developer's skills and projects but also to leverage the power of generative AI to create professional, job-market-ready career materials. The platform serves as both a dynamic personal website and a suite of intelligent tools aimed at streamlining the job application process for technology professionals.
+Portfolio is a modern, AI-enhanced personal portfolio and career development platform designed to help professionals showcase their skills while leveraging artificial intelligence to streamline the job application process.
 
-This project was built to demonstrate proficiency in full-stack web development, sophisticated AI integration using Google's latest models, and the ability to create practical, user-centric applications.
+The project combines a responsive personal portfolio with a suite of AI-driven career tools, demonstrating proficiency in full-stack web development, AI integration, and user-centered design.
 
 ## 2. Live Application
 
-The live, deployed version of the application can be accessed at the following URL:
-
--   **Live URL:** [https://studio--studio-6314929847-85136.us-central1.hosted.app/](https://studio--studio-6314929847-85136.us-central1.hosted.app/)
+- **Live URL:** [https://studio--studio-6314929847-85136.us-central1.hosted.app/](https://studio--studio-6314929847-85136.us-central1.hosted.app/)
 
 ## 3. Project Objectives
 
-The primary objectives of the CareerCraft AI project are to:
+The primary objectives of the Portfolio project are to:
 
 -   Provide a professional, visually engaging personal portfolio.
--   Showcase real-world projects, skills, and professional experience.
+-   Showcase real-world projects, skills, and experience.
 -   Integrate generative AI to assist with career material creation.
--   Demonstrate proficiency with modern web technologies and Firebase-based deployment.
--   Offer practical tools that solve real job-search challenges for developers and other professionals.
+-   Demonstrate modern web technologies and Firebase-based deployment.
+-   Offer practical tools that solve real job-search challenges.
 
 ## 4. System Overview
 
-The application is divided into two main, interconnected components:
+The application is divided into two main components:
 
-1.  **Public-Facing Portfolio Website:** A fully responsive, modern personal website that serves as a central hub for professional identity.
-2.  **AI-Powered Career Development Tools:** A suite of tools that use generative AI to automate and enhance the creation of career materials.
+1.  **Public-Facing Portfolio Website**
+2.  **AI-Powered Career Development Tools**
 
-These components work together to create a unified platform for career growth and professional showcasing.
+These components work together to create a unified career launch platform.
 
 ## 5. Features
 
 ### 5.1 Personal Portfolio Module
 
-A comprehensive and modern portfolio website featuring:
+A fully responsive and modern portfolio website consisting of:
 
--   **Home Page:** A professional introduction with a clear branding statement and quick access to contact information and social links.
--   **About Me Section:** A detailed professional biography, career objectives, and a dynamic display of technical and soft skills.
--   **Resume Section:** An interactive timeline format for education and work experience.
--   **Projects Section:** A grid-based layout showcasing key projects, complete with links to live demos, source code repositories, and detailed project pages.
--   **Contact Form:** A functional and accessible form to enable direct communication.
+-   **Home Page:** Professional introduction and quick access to contact/social links.
+-   **About Me Section:** Detailed professional biography, career goals, and dynamic skills display.
+-   **Resume Section:** Interactive timeline for education and work experience.
+-   **Projects Section:** Grid-based layout showcasing key projects with links to demos, source code, and detailed project pages.
+-   **Contact Form:** Functional form enabling direct communication.
 
 ### 5.2 AI-Powered Career Tools
 
-These tools are built using Google's Gemini models via the Genkit framework to provide intelligent content generation:
+These tools are built using Google Gemini models via the Genkit framework:
 
--   **ATS Resume Builder:** Generates keyword-rich resumes tailored for specific roles, designed to improve compatibility with modern Applicant Tracking Systems (ATS).
--   **LinkedIn Profile Generator:** Produces professionally written content for key LinkedIn sections, including summaries, headlines, and experience descriptions.
--   **Presentation Generator:** Creates a structured 7-minute project showcase presentation script and generates an AI-powered voiceover using Text-to-Speech technology.
--   **Job Strategy Dashboard:** A visual dashboard to track job application metrics (e.g., applications sent, interviews received) and visualize progress over time.
+-   **ATS Resume Builder:** Generates keyword-optimized resumes to improve compatibility with Applicant Tracking Systems.
+-   **LinkedIn Profile Generator:** Produces professional content for LinkedIn sections such as summaries and experience.
+-   **Presentation Generator:** Creates a structured 7-minute project presentation script and generates AI-powered voiceover using Text-to-Speech.
+-   **Job Strategy Dashboard:** Tracks job applications and visualizes metrics to refine job-search strategies.
+-   **Job Application Strategy Document:** Generates a structured document outlining job search goals, target roles, application timelines, skill gaps, and recommended actions to optimize employment outcomes.
 
 ## 6. Technology Stack
 
-CareerCraft AI is built using a modern, scalable, and AI-ready technology stack:
+The Portfolio project is built using a modern, scalable, and AI-ready stack:
 
 -   **Frontend:**
     -   **Framework:** Next.js (App Router)
@@ -75,12 +74,12 @@ CareerCraft AI is built using a modern, scalable, and AI-ready technology stack:
 
 ## 7. System Architecture
 
-The application follows a modular and server-centric architecture to ensure performance and maintainability:
+The application follows a modular architecture:
 
--   **Rendering:** Primarily uses Next.js Server Components for fast initial page loads, with Client Components used only for interactive UI elements.
--   **AI Logic:** AI functionality is encapsulated in server-side **Genkit Flows**. This isolates complex AI prompts and logic from the frontend, making the system more scalable and secure.
--   **Data Management:** Static portfolio data (like bio, skills, project details) is centralized for easy updates and consistency across the app.
--   **Deployment:** Firebase App Hosting handles the CI/CD pipeline, global content delivery, and server infrastructure.
+-   **Client-side rendering** handled by Next.js.
+-   **AI logic** encapsulated in Genkit flows.
+-   **Static and dynamic content** managed through reusable components.
+-   **Firebase App Hosting** handles deployment, scalability, and performance.
 
 ## 8. Project Structure
 
@@ -100,28 +99,28 @@ The application follows a modular and server-centric architecture to ensure perf
 │   └── use-toast.ts        # Custom hook for UI notifications
 └── /lib
     ├── data.ts             # Static portfolio data (bio, skills, etc.)
-    ├── placeholder-images.ts # Manages placeholder images for the UI
+    ├── placeholder-images.ts
     └── utils.ts            # Shared utility functions
 ```
 
 ## 9. Challenges and Solutions
 
--   **Challenge:** Integrating powerful AI functionality without negatively impacting application performance or user experience.
-    -   **Solution:** AI logic was isolated into asynchronous, server-side Genkit flows. This ensures that the frontend remains fast and responsive while AI tasks are processed efficiently in the background.
-
--   **Challenge:** Maintaining a clean, consistent, and scalable UI across multiple pages and components.
-    -   **Solution:** A design system was implemented using ShadCN UI components and Tailwind CSS. Creating a library of reusable components ensured visual consistency and accelerated development.
+-   **Challenge:** Integrating AI functionality without impacting performance.
+    -   **Solution:** Isolated AI logic into Genkit flows for efficient execution.
+-   **Challenge:** Maintaining a clean and scalable UI.
+    -   **Solution:** Used reusable components and a consistent design system.
 
 ## 10. Future Enhancements
 
--   **Authentication & Database:** Add Firebase Authentication for personalized dashboards and integrate Firestore to allow users to save and manage their generated documents.
--   **Advanced AI Tools:** Introduce new tools, such as a cover letter generator or an AI-powered interview preparation coach.
--   **Dynamic Job Matching:** Create a tool that analyzes a job description and automatically customizes a user's resume to match its keywords and requirements.
--   **Enhanced Analytics:** Implement more detailed analytics for the job application tracking dashboard.
+-   Authentication for personalized dashboards.
+-   Database-backed user profiles and saved documents.
+-   Advanced analytics for job application tracking.
+-   Additional AI tools (cover letters, interview preparation).
+-   Enhanced exportable Job Application Strategy Documents.
 
 ## 11. Conclusion
 
-The CareerCraft AI project successfully demonstrates the practical application of modern web technologies and generative AI to solve real-world career challenges. It serves as a strong portfolio piece, highlighting advanced skills in full-stack development, AI integration, system design, and production-level deployment using Firebase.
+The Portfolio project demonstrates the practical application of modern web technologies and generative AI to solve real-world career challenges. It highlights strong skills in frontend development, AI integration, system design, and deployment using Firebase.
 
 ## 12. Author
 

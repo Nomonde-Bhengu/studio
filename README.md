@@ -1,10 +1,10 @@
-# CareerCraft AI: Your Personal AI-Powered Career Launchpad
+# Nomonde's Portfolio: Your Personal AI-Powered Career Launchpad
 
-![CareerCraft AI Hero](https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlfGVufDB8fHx8MTc2NjM0MzkxNnww&ixlib=rb-4.1.0&q=80&w=1080)
+![Nomonde's Portfolio Hero](https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlfGVufDB8fHx8MTc2NjM0MzkxNnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Overview
 
-CareerCraft AI is a modern, AI-enhanced personal portfolio and career development platform. It's designed to not only showcase a developer's skills and projects but also to leverage generative AI for creating professional career materials. This project was built to demonstrate proficiency in modern web development, AI integration, and creating practical, user-centric tools.
+This project is a modern, AI-enhanced personal portfolio and career development platform. It's designed to not only showcase a developer's skills and projects but also to leverage generative AI for creating professional career materials. This project was built to demonstrate proficiency in modern web development, AI integration, and creating practical, user-centric tools.
 
 ---
 

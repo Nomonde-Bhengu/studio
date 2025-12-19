@@ -8,7 +8,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
-  title: 'CareerCraft AI',
+  title: "Nomonde's Portfolio",
   description: 'Your personal AI-powered career launchpad.',
 };
 
