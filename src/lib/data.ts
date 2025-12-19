@@ -119,7 +119,7 @@ export const defaultResumeData: ATSResumeInput = {
         title: e.role,
         company: e.company,
         startDate: e.period.split(' — ')[0],
-        endDate: e.period.split(' — ')[1],
+        endDate: e.period.split(' — ')[1] || 'present',
         description: e.description,
     })),
     projects: projects.map(p => ({
@@ -148,3 +148,4 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
+
