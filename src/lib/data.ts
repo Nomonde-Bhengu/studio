@@ -79,15 +79,6 @@ export const projects = [
         githubUrl: "https://github.com/Nomonde-Bhengu/Mo-Chat-Chatbot",
     },
     {
-        id: "3",
-        title: "Software Development Lifecycle",
-        description: "Experienced in the full software development lifecycle, including requirements gathering, design, implementation, testing, and deployment, utilizing Agile methodologies.",
-        tags: [".NET", "C#", "Agile", "Scrum"],
-        imagePlaceholderId: "project3",
-        liveDemoUrl: "#",
-        githubUrl: "#",
-    },
-    {
         id: "4",
         title: "Voice Assistant",
         description: "A voice-activated assistant application that can perform tasks and answer questions based on voice commands. It showcases natural language processing and voice recognition technologies.",
@@ -148,4 +139,5 @@ export const defaultPresentationData: PresentationInput = {
     capstoneFunctionality: `One of my key projects involved creating a comprehensive web application that showcases my ability to integrate front-end and back-end technologies effectively.`,
     futureLearningPlans: "I am continuously expanding my knowledge in AI and Machine Learning, and I'm excited to apply these skills to create more intelligent and impactful applications.",
 };
+
 
