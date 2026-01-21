@@ -1,11 +1,10 @@
-
 'use client';
 import Image from 'next/image';
-import { professionalBio, skills, experience, projects } from '@/lib/data';
+import { professionalBio, skills, projects } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Book, Briefcase, Code, Eye, Github, Linkedin, Mail, Send, FileText, Phone, MapPin } from 'lucide-react';
+import { Code, Eye, Github, Linkedin, Mail, Send, FileText, MapPin } from 'lucide-react';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
@@ -99,54 +98,6 @@ export default function Home() {
           </div>
         </section>
         
-        <section id="resume" className="py-16">
-            <h2 className="text-3xl font-bold mb-12 text-center">Resume</h2>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-              <div>
-                <h3 className="text-2xl font-bold mb-6 flex items-center gap-4">
-                  <Briefcase className="text-primary"/> Experience
-                </h3>
-                <ol className="relative border-l-2 border-primary/20 space-y-12">
-                  {experience.map((exp, index) => (
-                    <li key={index} className="ml-8">
-                       <span className="absolute flex items-center justify-center w-6 h-6 bg-primary/20 rounded-full -left-3 ring-4 ring-background">
-                        <Briefcase className="w-4 h-4 text-primary"/>
-                      </span>
-                      <h4 className="font-semibold text-lg">{exp.role}</h4>
-                      <p className="text-sm text-primary font-medium">{exp.company}</p>
-                      <p className="text-xs text-muted-foreground my-1">{exp.period}</p>
-                      <p className="text-muted-foreground text-sm">{exp.description}</p>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-              <div>
-                <h3 className="text-2xl font-bold mb-6 flex items-center gap-4">
-                  <Book className="text-primary"/> Education
-                </h3>
-                <ol className="relative border-l-2 border-primary/20 space-y-12">
-                    <li className="ml-8">
-                       <span className="absolute flex items-center justify-center w-6 h-6 bg-primary/20 rounded-full -left-3 ring-4 ring-background">
-                        <Book className="w-4 h-4 text-primary"/>
-                      </span>
-                      <h4 className="font-semibold text-lg">Software Engineering</h4>
-                      <p className="text-sm text-primary font-medium">WeThinkCode__</p>
-                      <p className="text-xs text-muted-foreground my-1">2023 - 2024</p>
-                    </li>
-                    <li className="ml-8">
-                       <span className="absolute flex items-center justify-center w-6 h-6 bg-primary/20 rounded-full -left-3 ring-4 ring-background">
-                        <Book className="w-4 h-4 text-primary"/>
-                      </span>
-                      <h4 className="font-semibold text-lg">BSC(Microbiology, BioChemisty & Genetics)</h4>
-                      <p className="text-sm text-primary font-medium">University Of Kwa-Zulu Natal</p>
-                      <p className="text-xs text-muted-foreground my-1">2016 - Pending</p>
-                    </li>
-                </ol>
-              </div>
-            </div>
-          </section>
-
         <section id="projects" className="py-16">
           <h2 className="text-3xl font-bold mb-12 text-center">Projects</h2>
           <div className="grid md:grid-cols-2 gap-8">
@@ -201,7 +152,7 @@ export default function Home() {
         <section id="contact" className="py-16">
           <h2 className="text-3xl font-bold mb-12 text-center">Contact Me</h2>
           <Card className="max-w-3xl mx-auto p-8 bg-secondary/50">
-             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 text-center">
+             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 text-center">
                 <div className="flex flex-col items-center">
                   <MapPin className="text-primary mb-2"/>
                   <h4 className="font-semibold">Location</h4>
@@ -211,11 +162,6 @@ export default function Home() {
                   <Mail className="text-primary mb-2"/>
                   <h4 className="font-semibold">Email</h4>
                   <a href={`mailto:${professionalBio.contact.email}`} className="text-sm text-muted-foreground hover:text-primary">{professionalBio.contact.email}</a>
-                </div>
-                <div className="flex flex-col items-center">
-                  <Phone className="text-primary mb-2"/>
-                  <h4 className="font-semibold">Phone</h4>
-                  <a href={`tel:${professionalBio.contact.phone}`} className="text-sm text-muted-foreground hover:text-primary">{professionalBio.contact.phone}</a>
                 </div>
             </div>
             <form className="grid grid-cols-1 md:grid-cols-2 gap-6">

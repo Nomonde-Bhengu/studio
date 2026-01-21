@@ -16,7 +16,6 @@ import { usePathname } from 'next/navigation';
 const mainNavLinks = [
     { name: 'Home', section: 'home' },
     { name: 'About', section: 'about' },
-    { name: 'Resume', section: 'resume' },
     { name: 'Projects', section: 'projects' },
     { name: 'Contact', section: 'contact' },
 ];
